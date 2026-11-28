@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-11-28T10:22:36.561Z",
+  "updatedAt": "2026-11-28T18:55:01.250Z",
   "items": [
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "source": "BleepingComputer",
+      "date": "2026-11-28T17:45:59.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "source": "BleepingComputer",
+      "date": "2026-11-28T15:32:49.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+    },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "source": "The Hacker News",
@@ -108,18 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-11-27T06:04:20.000Z",
       "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
-    },
-    {
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "source": "The Hacker News",
-      "date": "2026-11-27T05:48:20.000Z",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
-    },
-    {
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "source": "BleepingComputer",
-      "date": "2026-11-26T21:06:22.000Z",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/"
     }
   ]
 }
