@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-11-29T08:43:26.890Z",
+  "updatedAt": "2026-11-29T17:47:42.752Z",
   "items": [
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "source": "BleepingComputer",
+      "date": "2026-11-29T15:16:42.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "source": "BleepingComputer",
+      "date": "2026-11-29T14:20:29.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+    },
     {
       "title": "College Board confirms data breach after unauthorized password changes",
       "source": "BleepingComputer",
@@ -108,18 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-11-27T09:08:16.000Z",
       "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/"
-    },
-    {
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T08:06:58.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/"
-    },
-    {
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "source": "The Hacker News",
-      "date": "2026-11-27T06:04:20.000Z",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
     }
   ]
 }
