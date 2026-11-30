@@ -14,7 +14,7 @@
   min-height: clamp(15rem, 22vw, 20rem);
   overflow: hidden;
   border-radius: 12px;
-  color: #f5f7f1;
+  color: #fff;
   background: #172323;
 }
 
@@ -42,12 +42,11 @@
   align-items: center;
   flex-wrap: wrap;
   gap: .35rem .7rem;
-  color: #d5dfd8;
   font-size: .8rem;
 }
 
 .entry-byline img { border-radius: 50%; object-fit: cover; }
-.entry-byline strong { color: #f5f7f1; font-size: .9rem; }
+.entry-byline strong { font-size: .9rem; }
 .entry-byline time { font-variant-numeric: tabular-nums; }
 
 .entry-cover h1 {
@@ -63,7 +62,6 @@
 .entry-intro {
   max-width: 54ch;
   margin: .85rem 0 0;
-  color: #e1e9e3;
   font-size: clamp(.95rem, 1.25vw, 1.08rem);
   line-height: 1.65;
 }
@@ -82,17 +80,16 @@
   padding: .16rem .6rem;
   border-radius: .4rem;
   background: #2b4039;
-  color: #daebd7;
   font-size: .78rem;
 }
 
-.entry-tags li span { margin-right: .12em; color: #a7c6ac; }
+.entry-tags li span { margin-right: .12em; }
 
 .lab-entry .article-layout { margin-top: clamp(1.75rem, 4vw, 3.5rem); }
+html[data-theme="dark"] .lab-entry .article-layout { color: #fff; }
 .lab-entry .prose { padding-top: 0; line-height: 1.85; font-size: 1rem; }
 .lab-entry .prose > :first-child { margin-top: 0; }
 .lab-entry .prose h2 {
-  color: var(--accent);
   font-size: clamp(1.5rem, 2.2vw, 1.95rem);
   letter-spacing: -.035em;
 }
@@ -104,7 +101,7 @@
   border-left: 2px solid var(--border);
 }
 
-.lab-entry .toc-title { color: var(--accent); }
+.lab-entry .toc-title { color: inherit; }
 .lab-entry .mobile-toc { margin-top: 0; }
 
 @media (max-width: 800px) {
