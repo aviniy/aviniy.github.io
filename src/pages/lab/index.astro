@@ -5,4 +5,88 @@ import { allPosts, url } from '../../lib/posts.js';
 import { categories, categoryMatches } from '../../config/categories.js';
 const posts = await allPosts();
 ---
-<BaseLayout posts={posts}><div class="eyebrow">PERSONAL KNOWLEDGE BASE</div><h1>Aviniy's Lab</h1><p class="subtitle">Security Research &amp; Study Notes</p><p class="intro">정보보안, 리눅스, 웹 보안, 워게임 등을 공부하고 기록하는 개인 연구 공간.</p><section><h2>Recently Updated</h2><PostList posts={posts.slice(0,5)}/></section><section><h2>Categories</h2><div class="category-grid">{categories.map(c => <a href={url(`category/${encodeURIComponent(c.name)}/`)}><strong>{c.name}</strong><span>{posts.filter(p=>categoryMatches(p.data.category,c.name)).length} posts →</span></a>)}</div></section><section><h2>All Posts</h2><PostList posts={posts}/></section></BaseLayout>
+<BaseLayout posts={posts}>
+  <div class="eyebrow">PERSONAL KNOWLEDGE BASE</div>
+  <h1>Aviniy's Lab</h1>
+  <p class="subtitle">Security Research &amp; Study Notes</p>
+  <p class="intro">정보보안, 리눅스, 웹 보안, 워게임 등을 공부하고 기록하는 개인 연구 공간.</p>
+  <section>
+    <h2>Recently Updated</h2>
+    <PostList posts={posts.slice(0, 5)} />
+  </section>
+  <section>
+    <h2>Categories</h2>
+    <div class="category-grid">{categories.map(c => <a href={url(`category/${encodeURIComponent(c.name)}/`)}><strong>{c.name}</strong><span>{posts.filter(p=>categoryMatches(p.data.category,c.name)).length} posts →</span></a>)}</div>
+  </section>
+  <section id="all-posts">
+    <div class="all-posts-heading">
+      <h2>All Posts</h2>
+      <select id="home-post-sort" aria-label="전체 글 정렬" hidden>
+        <option value="updated" selected>수정된 순</option>
+        <option value="newest">최신순</option>
+        <option value="oldest">오래된순</option>
+      </select>
+    </div>
+    <PostList posts={posts} sortable />
+  </section>
+</BaseLayout>
+
+<script>
+  const sort = document.querySelector<HTMLSelectElement>('#home-post-sort');
+  const list = document.querySelector('#all-posts .post-list');
+
+  if (sort && list) {
+    const updatedRows = Array.from(list.querySelectorAll<HTMLElement>('[data-created-at]'));
+
+    if (updatedRows.length > 1) {
+      const applySort = () => {
+        if (sort.value === 'updated') {
+          list.append(...updatedRows);
+          return;
+        }
+
+        const direction = sort.value === 'oldest' ? 1 : -1;
+        const sortedRows = [...updatedRows].sort((a, b) =>
+          direction * (Number(a.dataset.createdAt) - Number(b.dataset.createdAt))
+        );
+        list.append(...sortedRows);
+      };
+
+      sort.addEventListener('change', applySort);
+      window.addEventListener('pageshow', applySort);
+      sort.hidden = false;
+    }
+  }
+</script>
+
+<style>
+  .all-posts-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin-bottom: 17px;
+  }
+
+  .all-posts-heading h2 {
+    margin: 0;
+  }
+
+  .all-posts-heading select {
+    min-height: 36px;
+    padding: 4px 9px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .all-posts-heading select:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+  }
+</style>
