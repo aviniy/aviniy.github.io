@@ -5,6 +5,11 @@ import { postUrl, rootUrl, url } from '../lib/posts.js';
 import SidebarNode from './SidebarNode.astro';
 
 const { posts = [] } = Astro.props;
+const currentPath = decodeURIComponent(Astro.url.pathname);
+const currentCategory = currentPath.startsWith(url('posts/'))
+  ? posts.find(post => decodeURIComponent(postUrl(post)) === currentPath)?.data.category
+  : undefined;
+const currentPage = path => url(path) === currentPath ? 'page' : undefined;
 const banditLevels = sortCategoryPosts(posts.filter(post => post.data.category === 'OverTheWire Bandit' && /^Level\s+\d+\b/i.test(post.data.title)), 'OverTheWire Bandit');
 const postNodes = list => list.map(post => ({ name: post.data.title, href: postUrl(post), kind: 'post' }));
 const miscPosts = posts.filter(post => post.data.category === 'Misc');
@@ -23,12 +28,12 @@ const tree = categories.map(group => {
 <aside class="sidebar" id="sidebar">
   <div class="brand"><a href={url()}>Aviniy's Lab</a></div>
   <nav aria-label="주 탐색">
-    <a class="nav-link" href={url()}>⌂ &nbsp; Home</a>
-    <a class="nav-link" href={url('search/')}>⌕ &nbsp; Search</a>
+    <a class="nav-link" href={url()} aria-current={currentPage('')}>⌂ &nbsp; Home</a>
+    <a class="nav-link" href={url('search/')} aria-current={currentPage('search/')}>⌕ &nbsp; Search</a>
     <div class="nav-heading">LIBRARY</div>
-    {tree.map(group => <SidebarNode node={group} posts={posts} depth={0} />)}
+    {tree.map(group => <SidebarNode node={group} posts={posts} currentPath={currentPath} currentCategory={currentCategory} />)}
     <div class="nav-heading">OTHER</div>
-    <a class="nav-link" href={url('about/')}>About</a>
+    <a class="nav-link" href={url('about/')} aria-current={currentPage('about/')}>About</a>
     <a class="nav-link" href={rootUrl()}>Personal Home</a>
     <a class="nav-link" href="https://aviniy-pagescms.vercel.app/aviniy/aviniy.github.io/main/collection/posts" rel="nofollow">Admin</a>
   </nav>

@@ -7,7 +7,7 @@ const posts = await allPosts();
 ---
 <BaseLayout posts={posts}>
   <div class="eyebrow">PERSONAL KNOWLEDGE BASE</div>
-  <h1>Aviniy's Lab</h1>
+  <h1 class="home-title">Aviniy's Lab</h1>
   <p class="subtitle">Security Research &amp; Study Notes</p>
   <p class="intro">정보보안, 리눅스, 웹 보안, 워게임 등을 공부하고 기록하는 개인 연구 공간.</p>
   <section>
@@ -21,11 +21,14 @@ const posts = await allPosts();
   <section id="all-posts">
     <div class="all-posts-heading">
       <h2>All Posts</h2>
-      <select id="home-post-sort" aria-label="전체 글 정렬" hidden>
-        <option value="updated" selected>수정된 순</option>
-        <option value="newest">최신순</option>
-        <option value="oldest">오래된순</option>
-      </select>
+      <label class="all-posts-sort" hidden>
+        <span>정렬</span>
+        <select id="home-post-sort" aria-label="전체 글 정렬">
+          <option value="updated" selected>수정된 순</option>
+          <option value="newest">최신순</option>
+          <option value="oldest">오래된순</option>
+        </select>
+      </label>
     </div>
     <PostList posts={posts} sortable />
   </section>
@@ -33,9 +36,10 @@ const posts = await allPosts();
 
 <script>
   const sort = document.querySelector<HTMLSelectElement>('#home-post-sort');
+  const sortLabel = sort?.closest('label');
   const list = document.querySelector('#all-posts .post-list');
 
-  if (sort && list) {
+  if (sort && sortLabel && list) {
     const updatedRows = Array.from(list.querySelectorAll<HTMLElement>('[data-created-at]'));
 
     if (updatedRows.length > 1) {
@@ -54,12 +58,17 @@ const posts = await allPosts();
 
       sort.addEventListener('change', applySort);
       window.addEventListener('pageshow', applySort);
-      sort.hidden = false;
+      sortLabel.hidden = false;
     }
   }
 </script>
 
 <style>
+  .home-title {
+    font-size: clamp(2.625rem, 4.6vw, 4.25rem);
+    line-height: 1.08;
+  }
+
   .all-posts-heading {
     display: flex;
     flex-wrap: wrap;
@@ -73,19 +82,30 @@ const posts = await allPosts();
     margin: 0;
   }
 
-  .all-posts-heading select {
+  .all-posts-sort:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .all-posts-sort select {
     min-height: 36px;
     padding: 4px 9px;
     border: 1px solid var(--border);
     border-radius: 6px;
-    background: var(--bg);
+    background: var(--side);
     color: var(--text);
     font: inherit;
-    font-size: 13px;
     cursor: pointer;
   }
 
-  .all-posts-heading select:focus-visible {
+  .all-posts-sort select:hover {
+    border-color: var(--muted);
+  }
+
+  .all-posts-sort select:focus-visible {
     outline: 2px solid var(--link);
     outline-offset: 2px;
   }

@@ -1,21 +1,24 @@
 ---
 import { categoryName, categoryLabel, categoryMatches } from '../config/categories.js';
 import { url } from '../lib/posts.js';
-const { node, posts = [], depth = 0 } = Astro.props;
+const { node, posts = [], depth = 0, currentPath, currentCategory } = Astro.props;
 const name = categoryName(node);
 const label = categoryLabel(node);
 const children = typeof node === 'string' ? [] : node.children || [];
-const href = typeof node === 'string' ? url(`category/${encodeURIComponent(name)}/`) : node.href || url(`category/${encodeURIComponent(name)}/`);
-const currentPath = decodeURIComponent(Astro.url.pathname);
-const nodePath = item => typeof item === 'string' ? url(`category/${encodeURIComponent(item)}/`) : item.href || url(`category/${encodeURIComponent(item.name)}/`);
-const hasCurrent = item => decodeURIComponent(nodePath(item)) === currentPath || (typeof item !== 'string' && item.children?.some(hasCurrent));
-const active = hasCurrent(node);
+const nodePath = item => item.href || url(`category/${encodeURIComponent(categoryName(item))}/`);
+const href = nodePath(node);
+const isCurrentPage = item => decodeURIComponent(nodePath(item)) === currentPath;
+const hasCurrentPage = item => isCurrentPage(item) || item.children?.some(hasCurrentPage);
+const active = hasCurrentPage(node) || (currentCategory && categoryMatches(currentCategory, name));
+const current = isCurrentPage(node) ? 'page'
+  : node.kind !== 'post' && name === currentCategory && !children.some(hasCurrentPage) ? 'location'
+  : undefined;
 const count = node.kind === 'post' ? null : posts.filter(post => categoryMatches(post.data.category, name)).length;
 ---
-{children.length ? <details class="nav-tree" data-category={name} data-active={active ? 'true' : undefined} open={active}>
+{children.length ? <details class="nav-tree" data-category={name} data-active={active ? 'true' : undefined} data-current={current} open={active}>
   <summary class:list={['nav-row', `depth-${depth}`]} aria-label={`${label} 접기 또는 펼치기`}><span class="nav-chevron" aria-hidden="true">▸</span><span class="nav-label">{label}</span><span class="nav-count">{count}</span></summary>
   <div class="nav-children">
-    <a class:list={['nav-link','nav-all',`depth-${depth + 1}`]} href={href}>전체 보기</a>
-    {children.map(child => <Astro.self node={child} posts={posts} depth={depth + 1} />)}
+    <a class:list={['nav-link','nav-all',`depth-${depth + 1}`]} href={href} aria-current={current}>전체 보기</a>
+    {children.map(child => <Astro.self node={child} posts={posts} depth={depth + 1} currentPath={currentPath} currentCategory={currentCategory} />)}
   </div>
-</details> : <a class:list={['nav-link','nav-leaf',`depth-${depth}`,{'is-active':active}]} href={href} aria-current={active ? 'page' : undefined}><span class="nav-label">{label}</span>{count !== null && <span class="nav-count">{count}</span>}</a>}
+</details> : <a class:list={['nav-link','nav-leaf',`depth-${depth}`]} href={href} aria-current={current}><span class="nav-label">{label}</span>{count !== null && <span class="nav-count">{count}</span>}</a>}
