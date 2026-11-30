@@ -87,6 +87,21 @@ content:
         type: string
         required: false
         readonly: true
+      - name: bodyFont
+        label: 본문 기본 글꼴
+        type: select
+        default: sans
+        options:
+          values:
+            - { value: sans, label: 고딕 }
+            - { value: serif, label: 명조 }
+            - { value: mono, label: 고정폭 }
+      - name: bodySize
+        label: 본문 기본 크기
+        type: select
+        default: 16px
+        options:
+          values: [14px, 16px, 18px, 20px, 24px, 28px, 32px]
       - name: body
         label: 본문
         type: rich-text
@@ -94,6 +109,8 @@ content:
         options:
           format: markdown
           switcher: true
+          articleTypography: true
+          labPreview: true
           path: posts
           rename: safe
 

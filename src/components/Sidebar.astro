@@ -37,7 +37,12 @@ const tree = categories.map(group => {
     <a class="nav-link" href={rootUrl()}>Personal Home</a>
     <a class="nav-link" href="https://aviniy-pagescms.vercel.app/aviniy/aviniy.github.io/main/collection/posts" rel="nofollow">Admin</a>
   </nav>
-  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="테마 전환">◐ &nbsp; 테마 전환</button>
+  <label class="theme-toggle">테마
+    <select id="theme-select">
+      <option value="system">시스템 설정</option><option value="light">밝게</option>
+      <option value="dark">어둡게</option><option value="blueprint">청사진 (테스트)</option>
+    </select>
+  </label>
 </aside>
 <script is:inline>
   try {

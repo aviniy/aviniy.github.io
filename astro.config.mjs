@@ -6,7 +6,7 @@ import { mathMarkdown } from './src/lib/math-markdown.js';
 export default defineConfig({
   site: 'https://aviniy.github.io',
   base: '/',
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: page => !page.endsWith('/lab/preview/') })],
   markdown: {
     processor: satteri({
       // Writeups contain shell variables; reserve double dollars for math.

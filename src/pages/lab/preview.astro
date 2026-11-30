@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCover from '../../components/ArticleCover.astro';
+import CodeHighlighter from '../../components/CodeHighlighter.astro';
+import { allPosts } from '../../lib/posts.js';
+import 'katex/dist/katex.min.css';
+import '../../styles/math.css';
+import '../../styles/lab-article.css';
+const placeholderDate = new Date('2000-01-01');
+---
+<BaseLayout title="게시글 미리보기" preview posts={await allPosts()}>
+  <p id="preview-placeholder">CMS에서 글을 작성한 뒤 사이트 미리보기를 열어 주세요.</p>
+  <article class="lab-entry" hidden>
+    <nav class="breadcrumbs" aria-label="현재 위치">Home / <span id="preview-category"></span></nav>
+    <ArticleCover title="게시글 미리보기" description=" " tags={[' ']} createdAt={placeholderDate} updatedAt={new Date('2000-01-02')} />
+    <div class="article-layout">
+      <div class="entry-body">
+        <details class="mobile-toc" hidden><summary>목차</summary><nav aria-label="목차"></nav></details>
+        <div class="prose"></div>
+      </div>
+      <aside class="toc" hidden><div class="toc-title">ON THIS PAGE</div><nav aria-label="목차"></nav></aside>
+    </div>
+  </article>
+  <CodeHighlighter />
+</BaseLayout>
+<style>
+  [hidden] { display: none !important; }
+  .article-layout:has(> .toc[hidden]) { display: block; }
+</style>
+<script>
+  import DOMPurify from 'dompurify';
+  import katex from 'katex';
+  import { articleTypography } from '../../lib/article-typography.js';
+
+  const cmsOrigin = 'https://aviniy-pagescms.vercel.app';
+  const article = document.querySelector<HTMLElement>('.lab-entry')!;
+  const prose = article.querySelector<HTMLElement>('.prose')!;
+  const formatDate = new Intl.DateTimeFormat('ko-KR', {year:'numeric', month:'2-digit', day:'2-digit', timeZone:'UTC'});
+
+  window.addEventListener('message', event => {
+    if (event.source !== window.parent || window.parent === window) return;
+    const local = ['localhost', '127.0.0.1'].includes(location.hostname) && event.origin === location.origin;
+    if (event.origin !== cmsOrigin && !local) return;
+    const draft = event.data;
+    if (draft?.type !== 'lab:article-preview' || typeof draft.html !== 'string') return;
+
+    const root = document.documentElement;
+    root.dataset.theme = draft.theme === 'light' ? 'light' : 'dark';
+    root.dataset.labPalette = draft.theme === 'blueprint' ? 'blueprint' : root.dataset.theme;
+    const themeSelect = document.querySelector<HTMLSelectElement>('#theme-select')!;
+    themeSelect.value = root.dataset.labPalette;
+    // Theme changes inside the preview belong only to this draft.
+    themeSelect.disabled = true;
+
+    article.querySelector('h1')!.textContent = draft.title || '제목 없는 글';
+    article.querySelector('#preview-category')!.textContent = draft.category || '';
+    const intro = article.querySelector<HTMLElement>('.entry-intro')!;
+    intro.textContent = draft.description || '';
+    intro.hidden = !intro.textContent;
+    const tags = article.querySelector<HTMLElement>('.entry-tags')!;
+    tags.replaceChildren();
+    for (const tag of Array.isArray(draft.tags) ? draft.tags : []) {
+      const li = document.createElement('li');
+      const hash = document.createElement('span');
+      hash.textContent = '#';
+      li.append(hash, String(tag));
+      tags.append(li);
+    }
+    tags.hidden = !tags.childElementCount;
+    const dates = [draft.createdAt, draft.updatedAt];
+    article.querySelectorAll('time').forEach((time, index) => {
+      const date = new Date(dates[index]);
+      time.hidden = !dates[index] || !Number.isFinite(+date) || (index === 1 && +date === +new Date(dates[0]));
+      time.textContent = time.hidden ? '' : (index ? '수정 ' : '작성 ') + formatDate.format(date);
+      if (!time.hidden) time.dateTime = date.toISOString();
+    });
+
+    const body = DOMPurify.sanitize(draft.html, {
+      RETURN_DOM_FRAGMENT: true,
+      ALLOWED_TAGS: 'p div span h1 h2 h3 h4 h5 h6 strong b em i del s u sub sup a img ul ol li blockquote pre code hr br table thead tbody tr td th details summary'.split(' '),
+      ALLOWED_ATTR: ['style','href','src','alt','title','class','colspan','rowspan','start','open','data-notion-code-syntax'],
+      ALLOW_DATA_ATTR: false,
+    });
+    for (const element of body.querySelectorAll<HTMLElement>('[style]')) {
+      const {color, fontSize} = element.style;
+      element.removeAttribute('style');
+      if (/^(?:#[\da-f]{3,8}|rgb\([\d.,%\s]+\))$/i.test(color)) element.style.color = color;
+      if (/^\d{1,2}px$/.test(fontSize)) element.style.fontSize = fontSize;
+    }
+    for (const img of body.querySelectorAll('img')) {
+      try {
+        const url = new URL(img.getAttribute('src') || '', location.origin);
+        if (url.origin === location.origin || /^data:image\/(png|jpeg|gif|webp);base64,/i.test(url.href)) img.src = url.href;
+        else img.removeAttribute('src');
+      } catch { img.removeAttribute('src'); }
+    }
+    for (const formula of body.querySelectorAll<HTMLElement>('.labMathBlock,.labMathInline')) {
+      katex.render(formula.textContent || '', formula, { displayMode: formula.classList.contains('labMathBlock'), throwOnError: false, trust: false });
+    }
+    Object.assign(prose.style, articleTypography(draft.bodyFont, draft.bodySize));
+    prose.replaceChildren(body);
+    const headings = Array.from(prose.querySelectorAll('h2,h3'));
+    headings.forEach((heading, index) => heading.id = 'preview-heading-' + index);
+    for (const toc of article.querySelectorAll<HTMLElement>('.toc,.mobile-toc')) {
+      toc.hidden = !headings.length;
+      const nav = toc.querySelector('nav')!;
+      nav.replaceChildren(...headings.map(heading => {
+        const link = document.createElement('a');
+        link.href = '#' + heading.id;
+        link.textContent = heading.textContent;
+        link.classList.toggle('indent', heading.tagName === 'H3');
+        return link;
+      }));
+    }
+    article.hidden = false;
+    document.querySelector('#preview-placeholder')?.remove();
+    document.dispatchEvent(new Event('lab:preview-rendered'));
+    window.parent.postMessage({type:'lab:preview-rendered'}, event.origin);
+  });
+  document.addEventListener('click', event => {
+    const link = (event.target as Element).closest('a');
+    if (link && !link.getAttribute('href')?.startsWith('#')) event.preventDefault();
+  });
+</script>

@@ -6,10 +6,8 @@ import { categories, categoryMatches } from '../../config/categories.js';
 const posts = await allPosts();
 ---
 <BaseLayout posts={posts}>
-  <div class="eyebrow">PERSONAL KNOWLEDGE BASE</div>
   <h1 class="home-title">Aviniy's Lab</h1>
   <p class="subtitle">Security Research &amp; Study Notes</p>
-  <p class="intro">정보보안, 리눅스, 웹 보안, 워게임 등을 공부하고 기록하는 개인 연구 공간.</p>
   <section>
     <h2>Recently Updated</h2>
     <PostList posts={posts.slice(0, 5)} />

@@ -1,0 +1,21 @@
+---
+import { date, rootUrl } from '../lib/posts.js';
+const { title, description, createdAt, updatedAt, tags } = Astro.props;
+---
+<header class="entry-cover">
+  <img class="entry-art" src={rootUrl('images/bocchi-the-rock.jpeg')} alt="" width="736" height="414" />
+  <div class="entry-heading">
+    <div class="entry-byline">
+      <img src={rootUrl('images/ryo-favicon.jpg')} width="30" height="30" alt="" />
+      <strong>aviniy</strong>
+      <time datetime={createdAt.toISOString()}>작성 {date(createdAt)}</time>
+      {updatedAt.getTime() !== createdAt.getTime() &&
+        <time datetime={updatedAt.toISOString()}>수정 {date(updatedAt)}</time>}
+    </div>
+    <h1 id="post-title">{title}</h1>
+    {description && <p class="entry-intro">{description}</p>}
+    {tags.length > 0 && <ul class="entry-tags" aria-label="글 태그">
+      {tags.map(tag => <li><span aria-hidden="true">#</span>{tag}</li>)}
+    </ul>}
+  </div>
+</header>

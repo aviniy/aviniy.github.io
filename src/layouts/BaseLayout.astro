@@ -7,4 +7,24 @@ const { title = "Aviniy's Lab", description = '정보보안, 리눅스, 웹 보�
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(rootUrl('images/aviniy-og.png'), Astro.site);
 ---
-<!doctype html><html lang="ko"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="description" content={description}/><meta property="og:type" content="website"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical.href}/><meta property="og:image" content={ogImage.href}/><meta property="og:image:width" content="1730"/><meta property="og:image:height" content="909"/><link rel="canonical" href={canonical.href}/><link rel="icon" href={rootUrl('images/ryo-favicon.jpg')} type="image/jpeg"/><title>{title}</title><script is:inline>try{const t=localStorage.getItem('theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script></head><body><a class="skip" href="#main">본문으로 이동</a><header class="mobile-header"><button id="menu-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="sidebar">☰</button><a href={rootUrl('lab/')}>Aviniy's Lab</a></header><Sidebar posts={posts}/><div id="scrim" hidden></div><main id="main" class="main"><div class="content"><slot /></div></main><script is:inline>const menu=document.querySelector('#menu-toggle'),side=document.querySelector('#sidebar'),scrim=document.querySelector('#scrim');function close(){side?.classList.remove('open');menu?.setAttribute('aria-expanded','false');scrim.hidden=true}menu?.addEventListener('click',()=>{const open=side.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));scrim.hidden=!open});scrim?.addEventListener('click',close);document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});document.querySelector('#theme-toggle')?.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;localStorage.setItem('theme',next)});</script></body></html>
+<!doctype html><html lang="ko"><head><meta charset="UTF-8"/>{Astro.props.preview && <><meta name="robots" content="noindex,nofollow"/><meta http-equiv="Content-Security-Policy" content="img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; form-action 'none'" /></>}<meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="description" content={description}/><meta property="og:type" content="website"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical.href}/><meta property="og:image" content={ogImage.href}/><meta property="og:image:width" content="1730"/><meta property="og:image:height" content="909"/><link rel="canonical" href={canonical.href}/><link rel="icon" href={rootUrl('images/ryo-favicon.jpg')} type="image/jpeg"/><title>{title}</title><script is:inline>
+const root = document.documentElement;
+function applyLabTheme(preference) {
+  const systemDark = matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = preference === 'blueprint' || preference === 'dark' || (preference === 'system' && systemDark) ? 'dark' : 'light';
+  root.dataset.labPalette = preference;
+}
+let initialTheme = 'system';
+try { initialTheme = localStorage.getItem('theme') || 'system'; } catch {}
+applyLabTheme(initialTheme);
+</script></head><body><a class="skip" href="#main">본문으로 이동</a><header class="mobile-header"><button id="menu-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="sidebar">☰</button><a href={rootUrl('lab/')}>Aviniy's Lab</a></header><Sidebar posts={posts}/><div id="scrim" hidden></div><main id="main" class="main"><div class="content"><slot /></div></main><script is:inline>const menu=document.querySelector('#menu-toggle'),side=document.querySelector('#sidebar'),scrim=document.querySelector('#scrim');function close(){side?.classList.remove('open');menu?.setAttribute('aria-expanded','false');scrim.hidden=true}menu?.addEventListener('click',()=>{const open=side.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));scrim.hidden=!open});scrim?.addEventListener('click',close);document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const themeSelect = document.querySelector('#theme-select');
+themeSelect.value = initialTheme;
+themeSelect.addEventListener('change', () => {
+  applyLabTheme(themeSelect.value);
+  try { localStorage.setItem('theme', themeSelect.value); } catch {}
+});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+  if (themeSelect.value === 'system') applyLabTheme('system');
+});
+</script></body></html>

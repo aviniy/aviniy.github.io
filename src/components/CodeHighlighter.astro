@@ -41,7 +41,7 @@ import '../styles/code-blocks.css';
     css: 'CSS', java: 'Java', sql: 'SQL', c: 'C', txt: 'Text', plaintext: 'Text'
   };
 
-  document.querySelectorAll<HTMLElement>('.prose pre').forEach((pre) => {
+  function highlightBlock(pre: HTMLElement) {
     const code = pre.querySelector('code');
     if (!code || pre.closest('.code-block')) return;
     const classLanguage = [...code.classList].find((name) => name.startsWith('language-'))?.slice(9);
@@ -86,5 +86,9 @@ import '../styles/code-blocks.css';
     pre.tabIndex = 0;
     pre.setAttribute('role', 'region');
     pre.setAttribute('aria-label', `${language} 코드 · 가로 스크롤 가능`);
-  });
+  }
+
+  const highlightBlocks = () => document.querySelectorAll<HTMLElement>('.prose pre').forEach(highlightBlock);
+  highlightBlocks();
+  document.addEventListener('lab:preview-rendered', highlightBlocks);
 </script>

@@ -6,7 +6,9 @@ import '../../../styles/math.css';
 import '../../../styles/lab-article.css';
 import { render } from 'astro:content';
 import * as cheerio from 'cheerio';
-import { allPosts, date, rootUrl, url } from '../../../lib/posts.js';
+import ArticleCover from '../../../components/ArticleCover.astro';
+import { articleTypography } from '../../../lib/article-typography.js';
+import { allPosts, url } from '../../../lib/posts.js';
 export async function getStaticPaths(){return (await allPosts()).map(post=>({params:{id:post.id},props:{post}}))}
 const { post } = Astro.props;
 const posts = await allPosts();
@@ -14,7 +16,8 @@ const { Content, headings } = await render(post);
 const imported = cheerio.load(post.body || '');
 const importedHeadings = imported('h2,h3').map((_,el)=>({depth:Number(el.tagName.slice(1)),slug:imported(el).attr('id'),text:imported(el).text()})).get();
 const toc = (headings.length ? headings : importedHeadings).filter(h=>h.depth===2 || h.depth===3);
-const { title, description, category, createdAt, updatedAt, tags } = post.data;
+const { title, description, category } = post.data;
+const typography = articleTypography(post.data.bodyFont, post.data.bodySize);
 ---
 <BaseLayout title={`${title} · Aviniy's Lab`} description={description} posts={posts}>
   <article class="lab-entry" aria-labelledby="post-title">
@@ -23,23 +26,7 @@ const { title, description, category, createdAt, updatedAt, tags } = post.data;
       <a href={url(`category/${encodeURIComponent(category)}/`)}>{category}</a>
     </nav>
 
-    <header class="entry-cover">
-      <img class="entry-art" src={rootUrl('images/bocchi-the-rock.jpeg')} alt="" width="736" height="414" />
-      <div class="entry-heading">
-        <div class="entry-byline">
-          <img src={rootUrl('images/ryo-favicon.jpg')} width="30" height="30" alt="" />
-          <strong>aviniy</strong>
-          <time datetime={createdAt.toISOString()}>작성 {date(createdAt)}</time>
-          {updatedAt.getTime() !== createdAt.getTime() &&
-            <time datetime={updatedAt.toISOString()}>수정 {date(updatedAt)}</time>}
-        </div>
-        <h1 id="post-title">{title}</h1>
-        {description && <p class="entry-intro">{description}</p>}
-        {tags.length > 0 && <ul class="entry-tags" aria-label="글 태그">
-          {tags.map(tag => <li><span aria-hidden="true">#</span>{tag}</li>)}
-        </ul>}
-      </div>
-    </header>
+    <ArticleCover {...post.data} />
 
     <div class="article-layout">
       <div class="entry-body">
@@ -47,7 +34,7 @@ const { title, description, category, createdAt, updatedAt, tags } = post.data;
           <summary>목차</summary>
           <nav aria-label="목차">{toc.map(h => <a class:list={[{ indent: h.depth === 3 }]} href={`#${h.slug}`}>{h.text}</a>)}</nav>
         </details>}
-        <div class="prose"><Content /></div>
+        <div class="prose" style={{ "font-family": typography.fontFamily, "font-size": typography.fontSize }}><Content /></div>
       </div>
       {toc.length > 0 && <aside class="toc">
         <div class="toc-title">ON THIS PAGE</div>
