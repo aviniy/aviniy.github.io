@@ -1,5 +1,5 @@
 ---
-title: 드림핵 devtools-sources
+title: Dreamhack devtools-sources
 description: 개발자 도구를 이용한 간단한 워게임 풀이
 category: Dreamhack Web
 tags:
