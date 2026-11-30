@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-11-30T08:14:55.986Z",
+  "updatedAt": "2026-11-30T21:27:15.141Z",
   "items": [
+    {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T21:26:26.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+    },
+    {
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T20:18:59.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+    },
+    {
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "source": "The Hacker News",
+      "date": "2026-11-30T17:53:41.000Z",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+    },
+    {
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "source": "The Hacker News",
+      "date": "2026-11-30T16:38:52.000Z",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+    },
+    {
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T16:20:14.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+    },
+    {
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "source": "The Hacker News",
+      "date": "2026-11-30T16:02:56.000Z",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    },
+    {
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "source": "The Hacker News",
+      "date": "2026-11-30T15:16:38.000Z",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+    },
+    {
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T15:01:11.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
+    },
+    {
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T13:08:08.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
+    },
+    {
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T12:39:54.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+    },
+    {
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "source": "The Hacker News",
+      "date": "2026-11-30T12:23:02.000Z",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+    },
+    {
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "source": "The Hacker News",
+      "date": "2026-11-30T12:04:14.000Z",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "date": "2026-11-30T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T11:24:10.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
+    },
+    {
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "source": "The Hacker News",
+      "date": "2026-11-30T10:43:14.000Z",
+      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
+    },
+    {
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T10:10:14.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+    },
+    {
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T08:53:56.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+    },
+    {
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "source": "The Hacker News",
+      "date": "2026-11-30T08:51:11.000Z",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+    },
     {
       "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
       "source": "The Hacker News",
@@ -12,114 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-11-29T15:16:42.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
-    },
-    {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "source": "BleepingComputer",
-      "date": "2026-11-29T14:20:29.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
-    },
-    {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "source": "BleepingComputer",
-      "date": "2026-11-28T17:45:59.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
-    },
-    {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "source": "BleepingComputer",
-      "date": "2026-11-28T15:32:49.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
-    },
-    {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "source": "The Hacker News",
-      "date": "2026-11-28T08:08:11.000Z",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
-    },
-    {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T19:26:04.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
-    },
-    {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T18:57:42.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
-    },
-    {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T17:06:13.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
-    },
-    {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "source": "The Hacker News",
-      "date": "2026-11-27T16:36:11.000Z",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T15:09:40.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
-    },
-    {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T15:00:10.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/"
-    },
-    {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T14:22:06.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA",
-      "date": "2026-11-27T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "source": "The Hacker News",
-      "date": "2026-11-27T11:49:34.000Z",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
-    },
-    {
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T11:18:36.000Z",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/"
-    },
-    {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "source": "The Hacker News",
-      "date": "2026-11-27T10:32:18.000Z",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html"
-    },
-    {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T10:10:15.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
-    },
-    {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T09:56:36.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "source": "The Hacker News",
-      "date": "2026-11-27T09:29:30.000Z",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
     }
   ]
 }
