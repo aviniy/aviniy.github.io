@@ -1,5 +1,5 @@
 ---
-title: Dreamhack-dreamhack-tools-cyberchef
+title: Dreamhack dreamhack-tools-cyberchef
 description: cyberchef 툴을 이용한 워게임 문제 풀이
 category: Dreamhack Misc
 tags:
