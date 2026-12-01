@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-11-30T21:27:15.141Z",
+  "updatedAt": "2026-12-01T10:52:45.883Z",
   "items": [
+    {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "source": "BleepingComputer",
+      "date": "2026-12-01T10:47:28.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+    },
+    {
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "source": "The Hacker News",
+      "date": "2026-12-01T10:23:27.000Z",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
+    },
+    {
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "source": "The Hacker News",
+      "date": "2026-12-01T09:37:01.000Z",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
+    },
+    {
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "source": "The Hacker News",
+      "date": "2026-12-01T07:38:25.000Z",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    },
+    {
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "source": "BleepingComputer",
+      "date": "2026-12-01T07:00:00.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
+    },
+    {
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "source": "The Hacker News",
+      "date": "2026-12-01T06:26:48.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    },
+    {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "source": "The Hacker News",
+      "date": "2026-12-01T06:20:22.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "source": "The Hacker News",
+      "date": "2026-12-01T05:27:31.000Z",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    },
+    {
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "source": "The Hacker News",
+      "date": "2026-12-01T05:10:24.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    },
+    {
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "source": "The Hacker News",
+      "date": "2026-12-01T02:29:47.000Z",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+    },
+    {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T23:16:29.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+    },
     {
       "title": "Turnitin confirms student data exposed in education platform breach",
       "source": "BleepingComputer",
@@ -54,72 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-11-30T13:08:08.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
-    },
-    {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "source": "BleepingComputer",
-      "date": "2026-11-30T12:39:54.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "source": "The Hacker News",
-      "date": "2026-11-30T12:23:02.000Z",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
-    },
-    {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "source": "The Hacker News",
-      "date": "2026-11-30T12:04:14.000Z",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA",
-      "date": "2026-11-30T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "source": "BleepingComputer",
-      "date": "2026-11-30T11:24:10.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "source": "The Hacker News",
-      "date": "2026-11-30T10:43:14.000Z",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
-    },
-    {
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "source": "BleepingComputer",
-      "date": "2026-11-30T10:10:14.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
-    },
-    {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "source": "BleepingComputer",
-      "date": "2026-11-30T08:53:56.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
-    },
-    {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "source": "The Hacker News",
-      "date": "2026-11-30T08:51:11.000Z",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
-    },
-    {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "source": "The Hacker News",
-      "date": "2026-11-30T05:46:07.000Z",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
-    },
-    {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "source": "BleepingComputer",
-      "date": "2026-11-29T15:16:42.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
     }
   ]
 }
