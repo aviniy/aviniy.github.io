@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-04T16:58:14.242Z",
+  "updatedAt": "2026-12-04T23:54:33.105Z",
   "items": [
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "source": "BleepingComputer",
+      "date": "2026-12-04T21:56:42.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "source": "BleepingComputer",
+      "date": "2026-12-04T19:18:19.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "source": "BleepingComputer",
+      "date": "2026-12-04T18:09:49.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+    },
     {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "source": "The Hacker News",
@@ -30,6 +48,12 @@
       "source": "The Hacker News",
       "date": "2026-12-04T12:02:04.000Z",
       "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "date": "2026-12-04T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     },
     {
       "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
@@ -96,30 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-04T01:08:48.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
-    },
-    {
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "source": "BleepingComputer",
-      "date": "2026-12-03T22:14:03.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
-    },
-    {
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "source": "BleepingComputer",
-      "date": "2026-12-03T21:39:06.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
-    },
-    {
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "source": "BleepingComputer",
-      "date": "2026-12-03T21:04:26.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
-    },
-    {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "source": "BleepingComputer",
-      "date": "2026-12-03T19:21:39.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
     }
   ]
 }
