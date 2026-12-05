@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-04T23:54:33.105Z",
+  "updatedAt": "2026-12-05T07:41:00.772Z",
   "items": [
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "source": "The Hacker News",
+      "date": "2026-12-05T05:55:22.000Z",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "source": "The Hacker News",
+      "date": "2026-12-05T05:51:09.000Z",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
     {
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "source": "BleepingComputer",
@@ -108,18 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-04T07:08:57.000Z",
       "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
-    },
-    {
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "source": "The Hacker News",
-      "date": "2026-12-04T04:19:14.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T01:08:48.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
     }
   ]
 }
