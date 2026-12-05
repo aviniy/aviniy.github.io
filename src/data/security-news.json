@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-05T07:41:00.772Z",
+  "updatedAt": "2026-12-05T17:11:32.344Z",
   "items": [
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "source": "BleepingComputer",
+      "date": "2026-12-05T15:05:15.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "source": "BleepingComputer",
+      "date": "2026-12-05T14:10:19.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "source": "The Hacker News",
+      "date": "2026-12-05T11:17:01.000Z",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "source": "The Hacker News",
+      "date": "2026-12-05T11:16:48.000Z",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "source": "The Hacker News",
+      "date": "2026-12-05T11:04:59.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
     {
       "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
       "source": "The Hacker News",
@@ -86,40 +116,10 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
     },
     {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "source": "The Hacker News",
-      "date": "2026-12-04T09:56:39.000Z",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-    },
-    {
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "source": "BleepingComputer",
       "date": "2026-12-04T09:44:22.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
-    },
-    {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T08:38:40.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
-    },
-    {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T07:37:14.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-    },
-    {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "source": "The Hacker News",
-      "date": "2026-12-04T07:26:58.000Z",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "source": "The Hacker News",
-      "date": "2026-12-04T07:08:57.000Z",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
     }
   ]
 }
