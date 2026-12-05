@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-05T17:11:32.344Z",
+  "updatedAt": "2026-12-05T23:14:30.898Z",
   "items": [
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "source": "BleepingComputer",
+      "date": "2026-12-05T20:33:30.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    },
+    {
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "source": "BleepingComputer",
+      "date": "2026-12-05T19:29:11.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "source": "The Hacker News",
+      "date": "2026-12-05T18:12:30.000Z",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "source": "The Hacker News",
+      "date": "2026-12-05T17:28:53.000Z",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
     {
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "source": "BleepingComputer",
@@ -96,30 +120,6 @@
       "source": "CISA",
       "date": "2026-12-04T12:00:00.000Z",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "source": "The Hacker News",
-      "date": "2026-12-04T11:36:14.000Z",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
-    },
-    {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "source": "The Hacker News",
-      "date": "2026-12-04T11:01:47.000Z",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
-    },
-    {
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T10:50:25.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
-    },
-    {
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T09:44:22.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
     }
   ]
 }
