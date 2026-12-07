@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-07T03:28:05.854Z",
+  "updatedAt": "2026-12-07T15:14:47.053Z",
   "items": [
+    {
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T15:00:10.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+    },
+    {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T14:51:42.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+    },
+    {
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "source": "The Hacker News",
+      "date": "2026-12-07T13:44:30.000Z",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+    },
+    {
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "source": "The Hacker News",
+      "date": "2026-12-07T12:56:26.000Z",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    },
+    {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T12:21:42.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+    },
+    {
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "source": "The Hacker News",
+      "date": "2026-12-07T11:39:40.000Z",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
+    },
+    {
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T11:18:27.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+    },
+    {
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T09:34:17.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T08:30:41.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "source": "The Hacker News",
+      "date": "2026-12-07T08:28:10.000Z",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "source": "The Hacker News",
+      "date": "2026-12-07T06:16:21.000Z",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "source": "The Hacker News",
+      "date": "2026-12-07T05:42:14.000Z",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+    },
     {
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
       "source": "BleepingComputer",
@@ -48,78 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-05T18:12:30.000Z",
       "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "source": "The Hacker News",
-      "date": "2026-12-05T17:28:53.000Z",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
-    },
-    {
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "source": "BleepingComputer",
-      "date": "2026-12-05T15:05:15.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
-    },
-    {
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "source": "BleepingComputer",
-      "date": "2026-12-05T14:10:19.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "source": "The Hacker News",
-      "date": "2026-12-05T11:17:01.000Z",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "source": "The Hacker News",
-      "date": "2026-12-05T11:16:48.000Z",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "source": "The Hacker News",
-      "date": "2026-12-05T11:04:59.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "source": "The Hacker News",
-      "date": "2026-12-05T05:55:22.000Z",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "source": "The Hacker News",
-      "date": "2026-12-05T05:51:09.000Z",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
-    },
-    {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T21:56:42.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
-    },
-    {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T19:18:19.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
-    },
-    {
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T18:09:49.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
-    },
-    {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "source": "The Hacker News",
-      "date": "2026-12-04T16:16:11.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
     }
   ]
 }
