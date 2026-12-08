@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-07T15:14:47.053Z",
+  "updatedAt": "2026-12-08T04:24:27.592Z",
   "items": [
+    {
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "source": "BleepingComputer",
+      "date": "2026-12-08T01:25:53.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+    },
+    {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T22:32:02.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+    },
+    {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T22:15:18.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    },
+    {
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T20:30:40.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    },
+    {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T18:25:28.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    },
+    {
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "source": "The Hacker News",
+      "date": "2026-12-07T17:50:04.000Z",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    },
+    {
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "source": "The Hacker News",
+      "date": "2026-12-07T16:12:42.000Z",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    },
     {
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "source": "BleepingComputer",
@@ -32,6 +74,12 @@
       "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
     },
     {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "CISA",
+      "date": "2026-12-07T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
       "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
       "source": "The Hacker News",
       "date": "2026-12-07T11:39:40.000Z",
@@ -44,10 +92,10 @@
       "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
     },
     {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
       "source": "BleepingComputer",
       "date": "2026-12-07T09:34:17.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
     },
     {
       "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
@@ -72,54 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-07T05:42:14.000Z",
       "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
-    },
-    {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "source": "BleepingComputer",
-      "date": "2026-12-06T21:27:55.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
-    },
-    {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "source": "BleepingComputer",
-      "date": "2026-12-06T21:01:30.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
-    },
-    {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "source": "BleepingComputer",
-      "date": "2026-12-06T18:36:49.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
-    },
-    {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-06T17:23:14.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
-    },
-    {
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "source": "BleepingComputer",
-      "date": "2026-12-06T15:13:25.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
-    },
-    {
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "source": "BleepingComputer",
-      "date": "2026-12-05T20:33:30.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-    },
-    {
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "source": "BleepingComputer",
-      "date": "2026-12-05T19:29:11.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "source": "The Hacker News",
-      "date": "2026-12-05T18:12:30.000Z",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     }
   ]
 }
