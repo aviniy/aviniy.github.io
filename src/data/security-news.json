@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-09T16:36:41.164Z",
+  "updatedAt": "2026-12-10T06:51:22.190Z",
   "items": [
+    {
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "source": "The Hacker News",
+      "date": "2026-12-10T06:20:08.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+    },
+    {
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "source": "BleepingComputer",
+      "date": "2026-12-09T23:05:10.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    },
+    {
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-09T20:57:15.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+    },
+    {
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "source": "BleepingComputer",
+      "date": "2026-12-09T20:11:08.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+    },
+    {
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "source": "The Hacker News",
+      "date": "2026-12-09T17:28:54.000Z",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+    },
     {
       "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
       "source": "BleepingComputer",
@@ -30,6 +60,12 @@
       "source": "The Hacker News",
       "date": "2026-12-09T12:40:00.000Z",
       "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+    },
+    {
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "date": "2026-12-09T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
     },
     {
       "title": "Microsoft resolves SQL Server issues caused by Windows updates",
@@ -84,42 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-09T08:25:38.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
-    },
-    {
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "source": "The Hacker News",
-      "date": "2026-12-09T07:04:21.000Z",
-      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
-    },
-    {
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "source": "The Hacker News",
-      "date": "2026-12-09T06:42:54.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
-    },
-    {
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-      "source": "The Hacker News",
-      "date": "2026-12-09T06:22:36.000Z",
-      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
-    },
-    {
-      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-      "source": "The Hacker News",
-      "date": "2026-12-09T06:22:09.000Z",
-      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
-    },
-    {
-      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-      "source": "The Hacker News",
-      "date": "2026-12-09T04:52:38.000Z",
-      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
-    },
-    {
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "source": "BleepingComputer",
-      "date": "2026-12-08T22:56:57.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
     }
   ]
 }
