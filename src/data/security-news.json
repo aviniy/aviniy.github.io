@@ -1,125 +1,125 @@
 {
-  "updatedAt": "2026-12-10T06:51:22.190Z",
+  "updatedAt": "2026-12-11T00:07:22.537Z",
   "items": [
     {
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "source": "The Hacker News",
-      "date": "2026-12-10T06:20:08.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
-    },
-    {
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
       "source": "BleepingComputer",
-      "date": "2026-12-09T23:05:10.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+      "date": "2026-12-10T23:15:51.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
     },
     {
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
       "source": "BleepingComputer",
-      "date": "2026-12-09T20:57:15.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+      "date": "2026-12-10T22:37:40.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
     },
     {
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
       "source": "BleepingComputer",
-      "date": "2026-12-09T20:11:08.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+      "date": "2026-12-10T21:38:10.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
     },
     {
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "source": "The Hacker News",
-      "date": "2026-12-09T17:28:54.000Z",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
-    },
-    {
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
       "source": "BleepingComputer",
-      "date": "2026-12-09T15:52:58.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+      "date": "2026-12-10T20:18:19.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
     },
     {
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
       "source": "BleepingComputer",
-      "date": "2026-12-09T15:01:11.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
+      "date": "2026-12-10T19:39:59.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
     },
     {
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
       "source": "The Hacker News",
-      "date": "2026-12-09T14:54:01.000Z",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+      "date": "2026-12-10T18:44:25.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
     },
     {
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
       "source": "The Hacker News",
-      "date": "2026-12-09T14:27:04.000Z",
-      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+      "date": "2026-12-10T18:18:28.000Z",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
     },
     {
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
       "source": "The Hacker News",
-      "date": "2026-12-09T12:40:00.000Z",
-      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+      "date": "2026-12-10T18:07:02.000Z",
+      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
     },
     {
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "source": "The Hacker News",
+      "date": "2026-12-10T17:43:18.000Z",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+    },
+    {
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "source": "BleepingComputer",
+      "date": "2026-12-10T17:28:06.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
+    },
+    {
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-10T17:14:11.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+    },
+    {
+      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "source": "The Hacker News",
+      "date": "2026-12-10T16:23:21.000Z",
+      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
+    },
+    {
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "source": "BleepingComputer",
+      "date": "2026-12-10T14:04:41.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "source": "The Hacker News",
+      "date": "2026-12-10T14:00:57.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+    },
+    {
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "source": "BleepingComputer",
+      "date": "2026-12-10T12:15:11.000Z",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+    },
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "source": "CISA",
-      "date": "2026-12-09T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+      "date": "2026-12-10T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "source": "BleepingComputer",
-      "date": "2026-12-09T11:56:28.000Z",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+      "title": "Systerel S2OPC",
+      "source": "CISA",
+      "date": "2026-12-10T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
     },
     {
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "source": "The Hacker News",
-      "date": "2026-12-09T11:30:00.000Z",
-      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
+      "title": "Sunhillo Sureline",
+      "source": "CISA",
+      "date": "2026-12-10T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
     },
     {
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "source": "The Hacker News",
-      "date": "2026-12-09T11:26:24.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "source": "CISA",
+      "date": "2026-12-10T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
     },
     {
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "source": "The Hacker News",
-      "date": "2026-12-09T11:07:42.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
-    },
-    {
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "source": "BleepingComputer",
-      "date": "2026-12-09T11:00:00.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
-    },
-    {
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "source": "BleepingComputer",
-      "date": "2026-12-09T10:50:25.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
-    },
-    {
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "source": "BleepingComputer",
-      "date": "2026-12-09T09:44:22.000Z",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
-    },
-    {
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-09T09:00:37.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-    },
-    {
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "source": "BleepingComputer",
-      "date": "2026-12-09T08:25:38.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+      "title": "Dynon SkyView HDX EFIS",
+      "source": "CISA",
+      "date": "2026-12-10T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
     }
   ]
 }
