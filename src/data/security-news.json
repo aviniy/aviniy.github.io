@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-11T15:00:06.874Z",
+  "updatedAt": "2026-12-12T07:42:02.232Z",
   "items": [
+    {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "source": "BleepingComputer",
+      "date": "2026-12-11T20:16:48.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    },
+    {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "source": "BleepingComputer",
+      "date": "2026-12-11T19:28:28.000Z",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+    },
+    {
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "source": "BleepingComputer",
+      "date": "2026-12-11T18:20:25.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+    },
+    {
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "source": "BleepingComputer",
+      "date": "2026-12-11T17:48:35.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+    },
+    {
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "source": "BleepingComputer",
+      "date": "2026-12-11T17:30:58.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
+    },
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "source": "BleepingComputer",
+      "date": "2026-12-11T17:09:20.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+    },
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "source": "The Hacker News",
+      "date": "2026-12-11T16:41:37.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+    },
+    {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "source": "BleepingComputer",
+      "date": "2026-12-11T15:01:11.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/"
+    },
     {
       "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
       "source": "The Hacker News",
@@ -18,6 +66,12 @@
       "source": "The Hacker News",
       "date": "2026-12-11T12:00:03.000Z",
       "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "CISA",
+      "date": "2026-12-11T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
@@ -66,60 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-11T07:04:46.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "source": "The Hacker News",
-      "date": "2026-12-11T06:35:13.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "source": "The Hacker News",
-      "date": "2026-12-11T05:03:54.000Z",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
-    },
-    {
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "source": "BleepingComputer",
-      "date": "2026-12-10T23:15:51.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
-    },
-    {
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-10T22:37:40.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
-    },
-    {
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "source": "BleepingComputer",
-      "date": "2026-12-10T21:38:10.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-10T20:18:19.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
-    },
-    {
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "source": "BleepingComputer",
-      "date": "2026-12-10T19:39:59.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
-    },
-    {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "source": "The Hacker News",
-      "date": "2026-12-10T18:44:25.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
-    },
-    {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "source": "The Hacker News",
-      "date": "2026-12-10T18:18:28.000Z",
-      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
     }
   ]
 }
