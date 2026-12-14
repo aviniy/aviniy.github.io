@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-13T13:24:47.176Z",
+  "updatedAt": "2026-12-14T05:02:28.708Z",
   "items": [
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "source": "BleepingComputer",
+      "date": "2026-12-13T15:26:13.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+    },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
       "source": "The Hacker News",
@@ -114,12 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-11T12:00:03.000Z",
       "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "source": "CISA",
-      "date": "2026-12-11T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
     }
   ]
 }
