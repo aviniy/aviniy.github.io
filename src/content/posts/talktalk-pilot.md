@@ -1,7 +1,7 @@
 ---
 title: 톡톡박사에 문제 20개를 넣어 봤다
 description: 톡톡박사에 논리, 수학, 코드, 이미지, 출처 검증 문제를 냈다. 코드 실행 결과와 새 대화에서 다시 물어본 결과를 기록했다.
-category: Study Notes
+category: Research
 tags:
   - AI
   - Benchmark
