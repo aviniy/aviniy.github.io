@@ -1,11 +1,53 @@
 {
-  "updatedAt": "2026-12-15T16:47:11.701Z",
+  "updatedAt": "2026-12-16T08:03:02.937Z",
   "items": [
+    {
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T07:19:18.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+    },
+    {
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "source": "The Hacker News",
+      "date": "2026-12-16T06:26:32.000Z",
+      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "source": "The Hacker News",
+      "date": "2026-12-16T05:46:48.000Z",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    },
+    {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "source": "BleepingComputer",
+      "date": "2026-12-15T20:53:52.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+    },
+    {
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "source": "BleepingComputer",
+      "date": "2026-12-15T20:00:03.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "source": "The Hacker News",
+      "date": "2026-12-15T16:22:43.000Z",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+    },
     {
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
       "source": "BleepingComputer",
       "date": "2026-12-15T16:18:25.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
+    },
+    {
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "source": "The Hacker News",
+      "date": "2026-12-15T16:10:25.000Z",
+      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
     },
     {
       "title": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -68,58 +110,16 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
     },
     {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "date": "2026-12-15T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
       "title": "Siemens SIMATIC S7 PLCs Web Server",
       "source": "CISA",
       "date": "2026-12-15T12:00:00.000Z",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
-    },
-    {
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "source": "CISA",
-      "date": "2026-12-15T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
-    },
-    {
-      "title": "Schneider Electric Google Brotli Decoder",
-      "source": "CISA",
-      "date": "2026-12-15T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
-    },
-    {
-      "title": "Siemens SCALANCE LPE9403 and LPE9423",
-      "source": "CISA",
-      "date": "2026-12-15T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
-    },
-    {
-      "title": "Siemens debsbom",
-      "source": "CISA",
-      "date": "2026-12-15T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
-    },
-    {
-      "title": "Siemens Tecnomatix Plant Simulation",
-      "source": "CISA",
-      "date": "2026-12-15T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
-    },
-    {
-      "title": "Siemens Building X Access for Android/iOS",
-      "source": "CISA",
-      "date": "2026-12-15T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
-    },
-    {
-      "title": "Advance Care IP Nurse Call System",
-      "source": "CISA",
-      "date": "2026-12-15T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
-    },
-    {
-      "title": "Siemens Private Mendix Platform",
-      "source": "CISA",
-      "date": "2026-12-15T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
     }
   ]
 }
