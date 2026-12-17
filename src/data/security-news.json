@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-17T19:44:03.444Z",
+  "updatedAt": "2026-12-17T23:37:13.882Z",
   "items": [
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "source": "BleepingComputer",
+      "date": "2026-12-17T20:19:23.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    },
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "source": "The Hacker News",
+      "date": "2026-12-17T19:48:21.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+    },
     {
       "title": "Redis suffers security breach exposing customer database backups",
       "source": "BleepingComputer",
@@ -108,18 +120,6 @@
       "source": "CISA",
       "date": "2026-12-17T12:00:00.000Z",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-    },
-    {
-      "title": "Crebri Technologies ERP",
-      "source": "CISA",
-      "date": "2026-12-17T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
-    },
-    {
-      "title": "Tenda Technology Co. HG15",
-      "source": "CISA",
-      "date": "2026-12-17T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
     }
   ]
 }
