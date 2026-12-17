@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-17T07:15:57.039Z",
+  "updatedAt": "2026-12-17T14:24:29.827Z",
   "items": [
+    {
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "source": "BleepingComputer",
+      "date": "2026-12-17T13:24:48.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+    },
+    {
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "source": "The Hacker News",
+      "date": "2026-12-17T12:57:41.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+    },
+    {
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "source": "The Hacker News",
+      "date": "2026-12-17T12:40:00.000Z",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+    },
+    {
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "source": "BleepingComputer",
+      "date": "2026-12-17T12:21:42.000Z",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+    },
+    {
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "source": "The Hacker News",
+      "date": "2026-12-17T11:30:39.000Z",
+      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-17T11:19:46.000Z",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+    },
+    {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "source": "BleepingComputer",
+      "date": "2026-12-17T10:00:00.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+    },
+    {
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "source": "The Hacker News",
+      "date": "2026-12-17T08:47:35.000Z",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    },
+    {
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "source": "The Hacker News",
+      "date": "2026-12-17T08:36:28.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "source": "The Hacker News",
+      "date": "2026-12-17T08:30:11.000Z",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+    },
+    {
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "source": "The Hacker News",
+      "date": "2026-12-17T08:01:26.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+    },
     {
       "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
       "source": "The Hacker News",
@@ -54,72 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-16T19:04:36.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-    },
-    {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "source": "The Hacker News",
-      "date": "2026-12-16T18:49:03.000Z",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    },
-    {
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "source": "BleepingComputer",
-      "date": "2026-12-16T18:15:05.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "source": "The Hacker News",
-      "date": "2026-12-16T17:00:55.000Z",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "source": "The Hacker News",
-      "date": "2026-12-16T16:56:17.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
-    },
-    {
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "source": "BleepingComputer",
-      "date": "2026-12-16T16:46:07.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
-    },
-    {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-16T15:28:51.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
-    },
-    {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "source": "The Hacker News",
-      "date": "2026-12-16T15:16:11.000Z",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
-    },
-    {
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "source": "BleepingComputer",
-      "date": "2026-12-16T15:00:10.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
-    },
-    {
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "source": "BleepingComputer",
-      "date": "2026-12-16T13:01:09.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
-    },
-    {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "source": "The Hacker News",
-      "date": "2026-12-16T12:54:08.000Z",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
-    },
-    {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA",
-      "date": "2026-12-16T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
     }
   ]
 }
