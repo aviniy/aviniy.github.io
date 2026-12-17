@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-16T18:55:46.427Z",
+  "updatedAt": "2026-12-17T00:55:58.014Z",
   "items": [
+    {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T22:32:21.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T21:37:40.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+    },
+    {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T20:46:03.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T20:42:34.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "source": "The Hacker News",
+      "date": "2026-12-16T19:26:51.000Z",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T19:04:36.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    },
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "source": "The Hacker News",
+      "date": "2026-12-16T18:49:03.000Z",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
     {
       "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
       "source": "BleepingComputer",
@@ -56,6 +98,12 @@
       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
     },
     {
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "date": "2026-12-16T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+    },
+    {
       "title": "Rebuild the planet",
       "source": "The Hacker News",
       "date": "2026-12-16T11:46:04.000Z",
@@ -72,54 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-16T10:54:04.000Z",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "source": "The Hacker News",
-      "date": "2026-12-16T10:24:02.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
-    },
-    {
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-16T09:34:00.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
-    },
-    {
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "source": "BleepingComputer",
-      "date": "2026-12-16T08:29:14.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
-    },
-    {
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "source": "BleepingComputer",
-      "date": "2026-12-16T07:19:18.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
-    },
-    {
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "source": "The Hacker News",
-      "date": "2026-12-16T07:14:09.000Z",
-      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
-    },
-    {
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "source": "The Hacker News",
-      "date": "2026-12-16T06:26:32.000Z",
-      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
-    },
-    {
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "source": "The Hacker News",
-      "date": "2026-12-16T05:46:48.000Z",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    },
-    {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "source": "BleepingComputer",
-      "date": "2026-12-15T20:53:52.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
     }
   ]
 }
