@@ -116,4 +116,4 @@ PC에서 재부팅 명령을 내린 시각을 기준으로 잡으면 종료와 �
 
 ---
 
-[함께 읽기 — 공기계로 SELinux 뚫기 →](/lab/projects/galaxy-a-quantum-home-server/)
+[함께 읽기 — 공기계로 SELinux 뚫기 →](/lab/projects/galaxy-a-quantum-selinux/)

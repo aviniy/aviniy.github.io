@@ -1,0 +1,17 @@
+---
+import LegacyRedirect from '../components/LegacyRedirect.astro';
+import { postRedirects } from '../config/post-redirects.js';
+import { allPosts, postUrl } from '../lib/posts.js';
+
+export async function getStaticPaths() {
+  const posts = new Map((await allPosts()).map(post => [post.id, post]));
+  const routes = [];
+  for (const [path, id] of postRedirects) {
+    const post = posts.get(id);
+    if (!post) continue;
+    routes.push({ params: { movedPost: path.slice(1, -1) }, props: { href: postUrl(post) } });
+  }
+  return routes;
+}
+---
+<LegacyRedirect href={Astro.props.href} />
