@@ -33,35 +33,36 @@ content:
         type: select
         required: true
         options:
+          hierarchy: [대분류, 중분류, 소분류]
           values:
             - Computer Science
-            - Computer Architecture
-            - Operating Systems
-            - Network
-            - Data Structures
+            - { value: Computer Architecture, parent: Computer Science }
+            - { value: Operating Systems, parent: Computer Science }
+            - { value: Network, parent: Computer Science }
+            - { value: Data Structures, parent: Computer Science }
             - Programming
-            - C
-            - Python
-            - Assembly
-            - Algorithm
-            - Baekjoon
-            - CodeTree
+            - { value: C, parent: Programming }
+            - { value: Python, parent: Programming }
+            - { value: Assembly, parent: Programming }
+            - { value: Algorithm, parent: Programming }
+            - { value: Baekjoon, parent: Algorithm }
+            - { value: CodeTree, parent: Algorithm }
             - Cybersecurity
-            - System Security
-            - Web Security
-            - Mobile Security
-            - Reverse Engineering
-            - Cryptography
-            - Digital Forensics
+            - { value: System Security, parent: Cybersecurity }
+            - { value: Web Security, parent: Cybersecurity }
+            - { value: Mobile Security, parent: Cybersecurity }
+            - { value: Reverse Engineering, parent: Cybersecurity }
+            - { value: Cryptography, parent: Cybersecurity }
+            - { value: Digital Forensics, parent: Cybersecurity }
             - Linux
             - Wargame & CTF
-            - Dreamhack
-            - OverTheWire
-            - CTF Writeups
+            - { value: Dreamhack, parent: Wargame & CTF }
+            - { value: OverTheWire, parent: Wargame & CTF }
+            - { value: CTF Writeups, parent: Wargame & CTF }
             - Research
-            - Threat Analysis
-            - Vulnerability Research
-            - Paper Review
+            - { value: Threat Analysis, parent: Research }
+            - { value: Vulnerability Research, parent: Research }
+            - { value: Paper Review, parent: Research }
             - Projects
             - Misc
       - name: tags

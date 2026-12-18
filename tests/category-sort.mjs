@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { parse } from 'yaml';
 import { sortCategoryPosts, sortPostsByUpdated } from '../src/lib/category-sort.js';
 import { allCategoryNames, categories, categoryMatches, categoryPath, categoryTrail, legacyCategories, postPath } from '../src/config/categories.js';
 
@@ -34,4 +36,12 @@ assert.equal(pathFor('OverTheWire', 'bandit-75b2803eb6'), 'wargame-ctf/overthewi
 assert.equal(pathFor('OverTheWire', 'level-1-level-2-11e9e8936e'), 'wargame-ctf/overthewire/bandit/level-1-to-2');
 assert.equal(pathFor('Research', 'talktalk-pilot'), 'research/talktalk-pilot');
 assert.equal(pathFor('Misc', '하위/한글'), 'misc/하위/한글');
-console.log('Library paths and category hierarchy verified');
+const config = parse(readFileSync(new URL('../.pages.yml', import.meta.url), 'utf8'));
+const collection = config.content.find(item => item.name === 'posts');
+const { hierarchy, values } = collection.fields.find(field => field.name === 'category').options;
+assert.equal(hierarchy.length, Math.max(...allCategoryNames().map(name => categoryTrail(name).length)));
+assert.deepEqual(values, allCategoryNames().map(value => {
+  const parent = categoryTrail(value).at(-2);
+  return parent ? { value, parent } : value;
+}), 'CMS choices and parents must follow the Lab navigation');
+console.log('Library paths and CMS category hierarchy verified');

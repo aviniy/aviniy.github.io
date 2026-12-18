@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
+import { load } from 'cheerio';
 import JSZip from 'jszip';
 
 const zip = new JSZip();
@@ -59,8 +60,40 @@ try {
   const second = run(); assert.equal(second.status,0,second.stderr);
   assert.deepEqual(await fs.readdir(postsDir),created);
   assert.match(second.stdout,/0개 페이지 가져오기 완료/);
+
+  const koreanSlug = '메모리와-포인터';
+  const koreanTitle = '메모리와 포인터';
+  await fs.writeFile(path.join(postsDir,`${koreanSlug}.md`),`---
+title: "${koreanTitle}"
+category: "Computer Architecture"
+createdAt: "2026-01-01"
+updatedAt: "2026-01-01"
+---
+
+포인터에는 메모리 주소가 저장됩니다.
+`,{encoding:'utf8',flag:'wx'});
+
   const build = spawnSync(process.execPath,[path.join(project,'node_modules/astro/bin/astro.mjs'),'build'],{cwd:root,encoding:'utf8'});
   assert.equal(build.status,0,build.stderr || build.stdout);
+  const categoryUrl = '/lab/computer-science/computer-architecture/';
+  const articleUrl = `${categoryUrl}${encodeURIComponent(koreanSlug)}/`;
+  const article = load(await fs.readFile(path.join(root,'dist',categoryUrl,koreanSlug,'index.html'),'utf8'));
+  assert.equal(article('article h1').text().trim(),koreanTitle);
+  assert.equal(article('article .prose p').first().text().trim(),'포인터에는 메모리 주소가 저장됩니다.');
+  assert.equal(new URL(article('link[rel="canonical"]').attr('href')).pathname,articleUrl);
+  const breadcrumbs = article('article .breadcrumbs a').toArray().map(link => [
+    article(link).text().trim(), article(link).attr('href')
+  ]);
+  assert.deepEqual(breadcrumbs,[
+    ['Home','/lab/'],
+    ['Computer Science','/lab/computer-science/'],
+    ['Computer Architecture',categoryUrl]
+  ]);
+  const search = load(await fs.readFile(path.join(root,'dist/lab/search/index.html'),'utf8'));
+  const result = JSON.parse(search('#search-data').text()).find(post => post.title === koreanTitle);
+  assert.equal(result?.url,articleUrl);
+  assert.equal(result.category,'Computer Science / Computer Architecture');
+
   const slug = created.find(x=>x.startsWith('노트-')).replace(/\.md$/,'');
   const output = await fs.readFile(path.join(root,'dist','lab','misc',slug,'index.html'),'utf8');
   checkLinks(output);
