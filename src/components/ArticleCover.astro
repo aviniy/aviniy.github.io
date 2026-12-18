@@ -13,7 +13,7 @@ const { title, description, createdAt, updatedAt, tags } = Astro.props;
         <time datetime={updatedAt.toISOString()}>수정 {date(updatedAt)}</time>}
     </div>
     <h1 id="post-title">{title}</h1>
-    {description && <p class="entry-intro">{description}</p>}
+    {description && description !== title && <p class="entry-intro">{description}</p>}
     {tags.length > 0 && <ul class="entry-tags" aria-label="글 태그">
       {tags.map(tag => <li><span aria-hidden="true">#</span>{tag}</li>)}
     </ul>}

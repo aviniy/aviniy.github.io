@@ -1,31 +1,75 @@
+function category(name, children = []) {
+  return { name, children: children.map(child => typeof child === 'string' ? category(child) : child) };
+}
+
 export const categories = [
-  { name: 'Information Security', children: ['System Security','Network Security','Web Security','Cryptography','Digital Forensics'] },
-  { name: 'Wargame', children: [
-    'OverTheWire Bandit',
-    { name: 'Dreamhack', children: [
-      { name: 'Dreamhack Web', label: 'Web' },
-      { name: 'Dreamhack Misc', label: 'Misc' },
-      { name: 'Dreamhack Forensics', label: 'Forensics' },
-      { name: 'Dreamhack System Hacking', label: 'System Hacking' },
-      { name: 'Dreamhack Reversing', label: 'Reversing' },
-      { name: 'Dreamhack Pwnable', label: 'Pwnable' },
-      { name: 'Dreamhack Crypto', label: 'Crypto' }
-    ] },
-    'CTF Writeups'
-  ] },
-  { name: 'Linux', children: ['Linux Basics','Commands','Shell Scripting'] },
-  { name: 'Research', children: ['Vulnerability Analysis','CVE Research','Security Tools'] },
-  { name: 'Misc', children: [] },
-  { name: 'Algorithm', children: ['Baekjoon'] },
-  { name: 'Study Notes', children: [] }
+  category('Computer Science', ['Computer Architecture', 'Operating Systems', 'Network', 'Data Structures']),
+  category('Programming', ['C', 'Python', 'Assembly', category('Algorithm', ['Baekjoon', 'CodeTree'])]),
+  category('Cybersecurity', [
+    'System Security', 'Web Security', 'Mobile Security', 'Reverse Engineering',
+    'Cryptography', 'Digital Forensics'
+  ]),
+  category('Linux'),
+  category('Wargame & CTF', ['Dreamhack', 'OverTheWire', 'CTF Writeups']),
+  category('Research', ['Threat Analysis', 'Vulnerability Research', 'Paper Review']),
+  category('Projects'),
+  category('Misc')
 ];
 
-export const categoryName = node => typeof node === 'string' ? node : node.name;
-export const categoryLabel = node => typeof node === 'string' ? node : node.label || node.name;
-export const categoryDescendants = node => [categoryName(node), ...(typeof node === 'string' ? [] : (node.children || []).flatMap(categoryDescendants))];
-export const allCategoryNames = () => categories.flatMap(categoryDescendants);
-export const categoryNode = name => {
-  const find = node => categoryName(node) === name ? node : typeof node === 'string' ? undefined : node.children?.map(find).find(Boolean);
-  return categories.map(find).find(Boolean);
+const trails = new Map();
+function indexCategories(nodes, parents = []) {
+  for (const { name, children } of nodes) {
+    if (trails.has(name)) throw new Error(`중복된 분류: ${name}`);
+    const trail = [...parents, name];
+    trails.set(name, trail);
+    indexCategories(children, trail);
+  }
+}
+indexCategories(categories);
+
+export const allCategoryNames = () => [...trails.keys()];
+export function categoryTrail(name) {
+  const trail = trails.get(name);
+  if (!trail) throw new Error(`등록되지 않은 분류: ${name}`);
+  return trail;
+}
+export const categoryMatches = (postCategory, name) => categoryTrail(postCategory).includes(name);
+export const categoryPath = name => categoryTrail(name)
+  .map(part => part.toLowerCase().replace(/[^a-z0-9]+/g, '-')).join('/');
+
+export function postPath({ id, data: { category } }) {
+  let slug = id;
+  if (category === 'Baekjoon') slug = id.replace(/^baekjoon-(?=\d+$)/, '');
+  if (category === 'Dreamhack') slug = id.replace(/^dreamhack-(?=.)/, '');
+  if (category === 'OverTheWire') {
+    const bandit = /^(bandit|level-\d+(?:-level-\d+)?)-[a-f0-9]{10}$/.exec(id);
+    if (bandit) slug = bandit[1] === 'bandit' ? 'bandit' : 'bandit/' + bandit[1].replace('-level-', '-to-');
+  }
+  return `${categoryPath(category)}/${slug}`;
+}
+
+// Keep links to category pages published before the library was reorganized.
+const aliases = {
+  'Information Security': 'Cybersecurity',
+  'Network Security': 'Cybersecurity',
+  Wargame: 'Wargame & CTF',
+  'OverTheWire Bandit': 'OverTheWire',
+  'Dreamhack Web': 'Dreamhack',
+  'Dreamhack Misc': 'Dreamhack',
+  'Dreamhack Forensics': 'Dreamhack',
+  'Dreamhack System Hacking': 'Dreamhack',
+  'Dreamhack Reversing': 'Dreamhack',
+  'Dreamhack Pwnable': 'Dreamhack',
+  'Dreamhack Crypto': 'Dreamhack',
+  'Linux Basics': 'Linux',
+  Commands: 'Linux',
+  'Shell Scripting': 'Linux',
+  'Vulnerability Analysis': 'Threat Analysis',
+  'CVE Research': 'Vulnerability Research',
+  'Security Tools': 'Research',
+  'Study Notes': 'Computer Science'
 };
-export const categoryMatches = (postCategory, name) => categoryDescendants(categoryNode(name) || name).includes(postCategory);
+export const legacyCategories = [
+  ...allCategoryNames().map(name => [name, name]),
+  ...Object.entries(aliases)
+];

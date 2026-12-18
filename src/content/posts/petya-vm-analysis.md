@@ -1,5 +1,5 @@
 ---
-title: "Petya.A VM 감염 분석 및 복구 시도 라이트업"
+title: "Petya.A VM 감염 분석 및 복구 시도"
 description: "격리 VM에서 Petya.A 감염 흔적을 분석하고 MBR·NTFS 복구를 시도한 기록."
 category: "Digital Forensics"
 tags: ["Petya","랜섬웨어","디지털 포렌식","NTFS"]
@@ -9,7 +9,7 @@ draft: false
 notionSource: "39857476-16b2-81b3-a574-ce8386479044"
 ---
 
-[정적 분석 Addendum](/posts/petya-static-analysis-addendum/)도 함께 정리했다.
+[정적 분석 Addendum](/lab/cybersecurity/digital-forensics/petya-static-analysis-addendum/)도 함께 정리했다.
 
 ## TL;DR
 
@@ -288,5 +288,5 @@ sector1_2047 sha256:
 - RAW 변환은 Defender 탐지 가능성 때문에 격리 환경에서 수행
 - 부트로커류는 MBR만이 아니라 MFT 손상 여부를 반드시 확인
 
-[Petya.A 정적 분석 Addendum 읽기](/posts/petya-static-analysis-addendum/)
+[Petya.A 정적 분석 Addendum 읽기](/lab/cybersecurity/digital-forensics/petya-static-analysis-addendum/)
 

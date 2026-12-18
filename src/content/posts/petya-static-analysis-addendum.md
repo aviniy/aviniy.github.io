@@ -9,7 +9,7 @@ draft: false
 notionSource: "39857476-16b2-81e8-b0b2-c103e0559903"
 ---
 
-[VM 감염 분석 및 복구 시도 라이트업](/posts/petya-vm-analysis/)의 정적 분석 보충 자료다.
+[VM 감염 분석 및 복구 시도](/lab/cybersecurity/digital-forensics/petya-vm-analysis/)의 정적 분석 보충 자료다.
 
 ## 요약
 

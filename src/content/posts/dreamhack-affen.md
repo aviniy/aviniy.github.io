@@ -1,7 +1,7 @@
 ---
-title: Dreamhack Affe!n
+title: Affe!n
 description: 아핀 암호 관련 드림핵 워게임 문제 풀이
-category: Dreamhack Crypto
+category: Dreamhack
 tags:
   - Dreamhack
   - Crypto
@@ -41,7 +41,7 @@ x는 원본 문자의 숫자 값이고, a와 b는 암호화에 사용하는 두�
 
 ![image.png](/images/image-28.png)
 
-자세한 증명은 스터디 노트에서 이어해보도록 하겠다. ([아핀 암호의 복호화 공식과 모듈러 연산 · Aviniy's Lab](https://aviniy.github.io/lab/posts/affine-cipher-decryption/))
+자세한 증명은 스터디 노트에서 이어해보도록 하겠다. ([아핀 암호의 복호화 공식과 모듈러 연산 · Aviniy's Lab](/lab/cybersecurity/cryptography/affine-cipher-decryption/))
 
 
 

@@ -1,7 +1,10 @@
 ---
-title: Dreamhack STREAMer-Prototype
+title: STREAMer-Prototype
 description: 드림핵 스트림 사이퍼 암호 워게임 문제 풀이
-category: Dreamhack Crypto
+category: Dreamhack
+tags:
+  - Dreamhack
+  - Crypto
 createdAt: 2026-11-19
 updatedAt: 2026-11-19
 draft: false

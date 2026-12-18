@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticlePage from '../../components/ArticlePage.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PostList from '../../components/PostList.astro';
+import { allCategoryNames, categoryMatches, categoryPath, postPath } from '../../config/categories.js';
+import { allPosts } from '../../lib/posts.js';
+import { sortCategoryPosts } from '../../lib/category-sort.js';
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  const categories = allCategoryNames().map(name => ({ params: { path: categoryPath(name) }, props: { name } }));
+  const articles = posts.map(post => ({ params: { path: postPath(post) }, props: { post } }));
+  const routes = [...categories, ...articles];
+  const paths = new Set();
+  for (const { params: { path } } of routes) {
+    if (paths.has(path)) throw new Error(`중복된 주소: /lab/${path}/`);
+    paths.add(path);
+  }
+  return routes;
+}
+
+const { name, post } = Astro.props;
+const posts = await allPosts();
+const filtered = post ? [] : sortCategoryPosts(posts.filter(p => categoryMatches(p.data.category, name)), name);
+---
+{post ? (
+  <ArticlePage post={post} posts={posts} />
+) : (
+  <BaseLayout title={`${name} · Aviniy's Lab`} posts={posts}>
+    <Breadcrumbs category={name} listing />
+    <h1>{name}</h1>
+    {filtered.length > 0 && <p class="muted">{filtered.length} posts</p>}
+    <PostList posts={filtered} />
+  </BaseLayout>
+)}

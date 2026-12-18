@@ -1,29 +1,11 @@
 ---
 import { categories } from '../config/categories.js';
-import { sortCategoryPosts } from '../lib/category-sort.js';
-import { postUrl, rootUrl, url } from '../lib/posts.js';
+import { rootUrl, url } from '../lib/posts.js';
 import SidebarNode from './SidebarNode.astro';
 
 const { posts = [] } = Astro.props;
 const currentPath = decodeURIComponent(Astro.url.pathname);
-const currentCategory = currentPath.startsWith(url('posts/'))
-  ? posts.find(post => decodeURIComponent(postUrl(post)) === currentPath)?.data.category
-  : undefined;
 const currentPage = path => url(path) === currentPath ? 'page' : undefined;
-const banditLevels = sortCategoryPosts(posts.filter(post => post.data.category === 'OverTheWire Bandit' && /^Level\s+\d+\b/i.test(post.data.title)), 'OverTheWire Bandit');
-const postNodes = list => list.map(post => ({ name: post.data.title, href: postUrl(post), kind: 'post' }));
-const miscPosts = posts.filter(post => post.data.category === 'Misc');
-const tree = categories.map(group => {
-  if (group.name === 'Wargame') return {
-    ...group,
-    children: group.children.map(child => child === 'OverTheWire Bandit' ? {
-      name: child,
-      children: postNodes(banditLevels)
-    } : child)
-  };
-  if (group.name === 'Misc') return { ...group, children: postNodes(miscPosts) };
-  return group;
-});
 ---
 <aside class="sidebar" id="sidebar">
   <div class="brand"><a href={url()}>Aviniy's Lab</a></div>
@@ -31,7 +13,7 @@ const tree = categories.map(group => {
     <a class="nav-link" href={url()} aria-current={currentPage('')}>⌂ &nbsp; Home</a>
     <a class="nav-link" href={url('search/')} aria-current={currentPage('search/')}>⌕ &nbsp; Search</a>
     <div class="nav-heading">LIBRARY</div>
-    {tree.map(group => <SidebarNode node={group} posts={posts} currentPath={currentPath} currentCategory={currentCategory} />)}
+    {categories.map(group => <SidebarNode node={group} posts={posts} currentPath={currentPath} />)}
     <div class="nav-heading">OTHER</div>
     <a class="nav-link" href={url('about/')} aria-current={currentPage('about/')}>About</a>
     <a class="nav-link" href={rootUrl()}>Personal Home</a>
@@ -40,7 +22,7 @@ const tree = categories.map(group => {
   <label class="theme-toggle">테마
     <select id="theme-select">
       <option value="system">시스템 설정</option><option value="light">밝게</option>
-      <option value="dark">어둡게</option><option value="blueprint">청사진 (테스트)</option>
+      <option value="dark">어둡게</option><option value="blueprint">청사진</option>
     </select>
   </label>
 </aside>

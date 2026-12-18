@@ -1,7 +1,7 @@
 ---
-title: Dreamhack EVER-igen
+title: EVER-igen
 description: 비즈네르 암호 관련 워게임 문제 풀이
-category: Dreamhack Crypto
+category: Dreamhack
 createdAt: 2026-11-13
 updatedAt: 2026-11-13
 draft: false

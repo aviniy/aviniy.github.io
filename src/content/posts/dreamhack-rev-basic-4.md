@@ -1,7 +1,7 @@
 ---
-title: Dreamhack rev-basic-4
+title: rev-basic-4
 description: IDA를 사용한 리버싱 풀이
-category: Dreamhack Reversing
+category: Dreamhack
 tags:
   - Dreamhack
   - Reversing

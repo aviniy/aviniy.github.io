@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CodeHighlighter from './CodeHighlighter.astro';
+import 'katex/dist/katex.min.css';
+import '../styles/math.css';
+import '../styles/lab-article.css';
+import { render } from 'astro:content';
+import * as cheerio from 'cheerio';
+import ArticleCover from './ArticleCover.astro';
+import { articleTypography } from '../lib/article-typography.js';
+import Breadcrumbs from './Breadcrumbs.astro';
+const { post, posts } = Astro.props;
+const { Content, headings } = await render(post);
+const imported = cheerio.load(post.body || '');
+const importedHeadings = imported('h2,h3').map((_,el)=>({depth:Number(el.tagName.slice(1)),slug:imported(el).attr('id'),text:imported(el).text()})).get();
+const toc = (headings.length ? headings : importedHeadings).filter(h=>h.depth===2 || h.depth===3);
+const { title, description, category } = post.data;
+const typography = articleTypography(post.data.bodyFont, post.data.bodySize);
+---
+<BaseLayout title={`${title} · Aviniy's Lab`} description={description} posts={posts}>
+  <article class="lab-entry" aria-labelledby="post-title">
+    <Breadcrumbs category={category} />
+
+    <ArticleCover {...post.data} />
+
+    <div class="article-layout">
+      <div class="entry-body">
+        {toc.length > 0 && <details class="mobile-toc">
+          <summary>목차</summary>
+          <nav aria-label="목차">{toc.map(h => <a class:list={[{ indent: h.depth === 3 }]} href={`#${h.slug}`}>{h.text}</a>)}</nav>
+        </details>}
+        <div class="prose" style={{ "font-family": typography.fontFamily, "font-size": typography.fontSize }}><Content /></div>
+      </div>
+      {toc.length > 0 && <aside class="toc">
+        <div class="toc-title">ON THIS PAGE</div>
+        <nav aria-label="목차">{toc.map(h => <a class:list={[{ indent: h.depth === 3 }]} href={`#${h.slug}`}>{h.text}</a>)}</nav>
+      </aside>}
+    </div>
+  </article>
+  <CodeHighlighter />
+  <dialog id="image-dialog" aria-label="이미지 확대"><button type="button" aria-label="닫기">×</button><img alt=""/></dialog><script is:inline>const dialog=document.querySelector('#image-dialog');document.querySelectorAll('.prose img').forEach(img=>{img.tabIndex=0;img.addEventListener('click',()=>{dialog.querySelector('img').src=img.src;dialog.querySelector('img').alt=img.alt;dialog.showModal()});img.addEventListener('keydown',e=>{if(e.key==='Enter')img.click()})});dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});document.querySelectorAll('.prose a[href^="http"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});</script>
+</BaseLayout>

@@ -1,8 +1,16 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { allPosts, postUrl } from '../../lib/posts.js';
+import { categoryTrail } from '../../config/categories.js';
 const posts = await allPosts();
-const index = posts.map(p => ({title:p.data.title,description:p.data.description,category:p.data.category,tags:p.data.tags,url:postUrl(p),body:p.body.replace(/<[^>]+>/g,' ').slice(0,12000)}));
+const index = posts.map(post => ({
+  title: post.data.title,
+  description: post.data.title === post.data.description ? '' : post.data.description,
+  category: categoryTrail(post.data.category).join(' / '),
+  tags: post.data.tags,
+  url: postUrl(post),
+  body: post.body.replace(/<[^>]+>/g, ' ').slice(0, 12000)
+}));
 ---
 <BaseLayout title="Search · Aviniy's Lab" posts={posts}><div class="eyebrow">SEARCH</div><h1>Search</h1><label for="q">게시글 검색</label><input id="q" type="search" placeholder="제목, 본문, 카테고리, 태그 검색" autocomplete="off"/><p id="search-count" class="muted" aria-live="polite"></p><div id="results" class="post-list"></div><script id="search-data" type="application/json" set:html={JSON.stringify(index).replace(/</g,'\\u003c')}></script>
 <script is:inline>

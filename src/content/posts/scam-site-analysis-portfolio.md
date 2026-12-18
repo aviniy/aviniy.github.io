@@ -1,7 +1,7 @@
 ---
 title: "스캠 의심 사이트 분석 포트폴리오"
 description: "유인 흐름과 웹 구현을 관찰하고, 확인한 사실과 추정을 구분해 정리한 사례 모음."
-category: "Vulnerability Analysis"
+category: "Threat Analysis"
 tags: ["웹 보안", "사기 예방", "사례 분석"]
 createdAt: "2026-11-03"
 updatedAt: "2026-11-03"

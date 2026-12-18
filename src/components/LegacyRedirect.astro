@@ -1,0 +1,17 @@
+---
+const { href } = Astro.props;
+---
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={new URL(href, Astro.site)} />
+    <title>페이지 이동 중 · Aviniy's Lab</title>
+    <script is:inline data-href={href}>
+      location.replace(document.currentScript.dataset.href + location.search + location.hash);
+    </script>
+    <meta http-equiv="refresh" content={`0;url=${href}`} />
+  </head>
+  <body><a href={href}>새 주소로 이동</a></body>
+</html>

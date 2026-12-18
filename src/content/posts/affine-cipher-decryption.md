@@ -1,7 +1,7 @@
 ---
 title: 아핀 암호의 복호화 공식과 모듈러 연산
 description: 아핀 암호의 복호화 공식이 암호화 함수의 역함수가 되는 이유
-category: Study Notes
+category: Cryptography
 tags:
   - Affine
   - Crypto

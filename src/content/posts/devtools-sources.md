@@ -1,9 +1,10 @@
 ---
-title: Dreamhack devtools-sources
+title: devtools-sources
 description: 개발자 도구를 이용한 간단한 워게임 풀이
-category: Dreamhack Web
+category: Dreamhack
 tags:
   - Dreamhack
+  - Web
   - Wargame
 createdAt: 2026-11-30
 updatedAt: 2026-11-30

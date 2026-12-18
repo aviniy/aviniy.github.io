@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostList from '../../components/PostList.astro';
-import { allPosts, url } from '../../lib/posts.js';
+import { allPosts, categoryUrl } from '../../lib/posts.js';
 import { categories, categoryMatches } from '../../config/categories.js';
 const posts = await allPosts();
 ---
@@ -14,7 +14,7 @@ const posts = await allPosts();
   </section>
   <section>
     <h2>Categories</h2>
-    <div class="category-grid">{categories.map(c => <a href={url(`category/${encodeURIComponent(c.name)}/`)}><strong>{c.name}</strong><span>{posts.filter(p=>categoryMatches(p.data.category,c.name)).length} posts →</span></a>)}</div>
+    <div class="category-grid">{categories.map(c => <a href={categoryUrl(c.name)}><strong>{c.name}</strong><span>{posts.filter(p=>categoryMatches(p.data.category,c.name)).length} posts →</span></a>)}</div>
   </section>
   <section id="all-posts">
     <div class="all-posts-heading">

@@ -1,8 +1,8 @@
 ---
 title: "Level 0"
 description: "Level 0"
-category: "OverTheWire Bandit"
-tags: []
+category: "OverTheWire"
+tags: ["Bandit"]
 createdAt: "2026-11-03"
 updatedAt: "2026-11-03"
 draft: false
@@ -19,18 +19,18 @@ notionSource: "01377189-8ded-49f7-a965-ccdae8430911_ExportBlock-70e51c03-942c-49
 </p><p id="36a57476-16b2-80c2-aac5-e06953fcaa2f" class="" dir="auto">
 </p><h2 id="튜토리얼-2" class="" dir="auto">튜토리얼</h2><p id="36a57476-16b2-807f-b2ce-e4f32f127c5a" class="" dir="auto">
 </p><p id="36a57476-16b2-801b-9cc4-f7164931b01b" class="" dir="auto">     구글에 “bandit overthewire” 라고 쳐줍니다. 그러면</p><p id="36a57476-16b2-806a-af2a-f13f8b0e304e" class="" dir="auto">
-</p><figure id="36a57476-16b2-80f5-9859-ca99d318a905" class="image" data-notion-image="Level%200/image.png" dir="ltr"><a href="../../assets/notion/509108511b.png"><img src="../../assets/notion/509108511b.png"></a></figure><p id="3f157476-16b2-80b2-ac89-f6b3d0e95060" class="" dir="auto">
+</p><figure id="36a57476-16b2-80f5-9859-ca99d318a905" class="image" data-notion-image="Level%200/image.png" dir="ltr"><a href="/assets/notion/509108511b.png"><img src="/assets/notion/509108511b.png"></a></figure><p id="3f157476-16b2-80b2-ac89-f6b3d0e95060" class="" dir="auto">
 </p><p id="3f157476-16b2-8016-9e0e-ff60912e9a59" class="" dir="auto">
 </p><p id="3f157476-16b2-80fd-91dc-cdef796bd4e3" class="" dir="auto">
 </p><p id="36a57476-16b2-80aa-b0ac-c7e5b535c71e" class="" dir="auto">
 </p><p id="36a57476-16b2-80ee-8bff-fe6578bd5784" class="" dir="auto">이런 사이트가 뜰텐데 들어가줍니다.</p><p id="36a57476-16b2-8085-9793-daf60dae23aa" class="" dir="auto">
 </p><p id="36a57476-16b2-8056-9355-d7179d067ab0" class="" dir="auto">(ip: <a href="https://overthewire.org/wargames/bandit/">https://overthewire.org/wargames/bandit/</a>)</p><p id="36a57476-16b2-800b-ba2f-e755d70a3050" class="" dir="auto">
-</p><figure id="36a57476-16b2-8039-947a-d5a488c04f73" class="image" data-notion-image="Level%200/image%201.png" dir="ltr"><a href="../../assets/notion/cadd792eb4.png"><img src="../../assets/notion/cadd792eb4.png"></a></figure><p id="3f157476-16b2-80f3-9d2f-ec66dd4b526f" class="" dir="auto">
+</p><figure id="36a57476-16b2-8039-947a-d5a488c04f73" class="image" data-notion-image="Level%200/image%201.png" dir="ltr"><a href="/assets/notion/cadd792eb4.png"><img src="/assets/notion/cadd792eb4.png"></a></figure><p id="3f157476-16b2-80f3-9d2f-ec66dd4b526f" class="" dir="auto">
 </p><p id="3f157476-16b2-80d6-b891-e412c54683a2" class="" dir="auto">
 </p><p id="3f157476-16b2-801c-a60a-fa5d67fa6abf" class="" dir="auto">
 </p><p id="36a57476-16b2-8066-88e7-fcd77beed7ac" class="" dir="auto">
 </p><p id="36a57476-16b2-80d5-a07b-ff8454fb373a" class="" dir="auto">그러면 왼쪽에 주루룩 뜨는데 레벨 0부터 풀어주면 됩니다.</p><p id="36a57476-16b2-809b-b6f1-e2372999ac21" class="" dir="auto">
-</p><figure id="36a57476-16b2-8092-b41b-c0a1bbd57f96" class="image" data-notion-image="Level%200/image%202.png" dir="ltr"><a href="../../assets/notion/ab02082076.png"><img src="../../assets/notion/ab02082076.png"></a></figure><p id="3f157476-16b2-8077-8aad-c6861f1dddf9" class="" dir="auto">
+</p><figure id="36a57476-16b2-8092-b41b-c0a1bbd57f96" class="image" data-notion-image="Level%200/image%202.png" dir="ltr"><a href="/assets/notion/ab02082076.png"><img src="/assets/notion/ab02082076.png"></a></figure><p id="3f157476-16b2-8077-8aad-c6861f1dddf9" class="" dir="auto">
 </p><p id="36a57476-16b2-8044-8328-c5041148c64c" class="" dir="auto">(Level 0 페이지)</p><p id="36a57476-16b2-8014-b5f2-f4cb08e82ec1" class="" dir="auto">
 </p><p id="36a57476-16b2-801b-99dd-e86ae6f8ad72" class="" dir="auto"><strong>bandit의 장점은 아무래도 윈도우 환경에서 할 수 있다는 장점이 있습니다. cmd나 파워쉘로도 바로 가능합니다. 굳이 vm 깔아서 리눅스 설치를 하지 않아도 된다는 장점이 있죠. 리눅스로 하실 분들은 바로 리눅스로 하셔도 됩니다.</strong></p><p id="36a57476-16b2-805f-b92b-f5104b8b1820" class="" dir="auto">
 </p><p id="36a57476-16b2-8001-8b26-eb7fc8addd43" class="" dir="auto">왼쪽 상단의 “SSH Information” 이라고 적혀있는걸 보면 Host와 포트 번호를 알 수 있습니다. cmd를 켜주셔서 저 주소로 ssh 접속을 해주면 됩니다.</p><p id="36a57476-16b2-8079-a826-fb60bf67b492" class="" dir="auto">
@@ -39,24 +39,24 @@ notionSource: "01377189-8ded-49f7-a965-ccdae8430911_ExportBlock-70e51c03-942c-49
 </p><pre id="36a57476-16b2-80cd-ab61-e937a469ae12" class="code code-wrap" data-notion-code-syntax="bash"><code class="language-bash">ssh bandit레벨@bandit.labs.overthewire.org -p 2220</code></pre><p id="3f157476-16b2-8004-8ae5-c847fc784bd1" class="" dir="auto">
 </p><p id="36a57476-16b2-8020-b3f7-ca3d17533ad6" class="" dir="auto">
 </p><p id="36a57476-16b2-80fd-97af-c82858d704fd" class="" dir="auto">입니다. 0레벨 부터 풀거니까 0으로 써준겁니다.</p><p id="36a57476-16b2-80d5-9d97-c0a668eab355" class="" dir="auto">
-</p><figure id="36a57476-16b2-8062-b924-f18086735524" class="image" data-notion-image="Level%200/image%203.png" dir="ltr"><a href="../../assets/notion/154938eaf7.png"><img src="../../assets/notion/154938eaf7.png"></a></figure><p id="36a57476-16b2-80a7-bb1f-cb029da80f26" class="" dir="auto">
+</p><figure id="36a57476-16b2-8062-b924-f18086735524" class="image" data-notion-image="Level%200/image%203.png" dir="ltr"><a href="/assets/notion/154938eaf7.png"><img src="/assets/notion/154938eaf7.png"></a></figure><p id="36a57476-16b2-80a7-bb1f-cb029da80f26" class="" dir="auto">
 </p><p id="36a57476-16b2-8090-acab-e07b94f184ab" class="" dir="auto">치면 여기로 연결하는게 확실하냐 yes no 어쩌고 선택창이 뜨는데 그냥 yes를 치면 됩니다.</p><p id="36a57476-16b2-8098-829f-d741e16e33a4" class="" dir="auto">
-</p><figure id="36a57476-16b2-80fd-8a9b-e9442fe2ec45" class="image" data-notion-image="Level%200/image%204.png" dir="ltr"><a href="../../assets/notion/1a64e4b69e.png"><img src="../../assets/notion/1a64e4b69e.png"></a></figure><p id="3f157476-16b2-8006-b824-ee86ad8915ca" class="" dir="auto">
+</p><figure id="36a57476-16b2-80fd-8a9b-e9442fe2ec45" class="image" data-notion-image="Level%200/image%204.png" dir="ltr"><a href="/assets/notion/1a64e4b69e.png"><img src="/assets/notion/1a64e4b69e.png"></a></figure><p id="3f157476-16b2-8006-b824-ee86ad8915ca" class="" dir="auto">
 </p><p id="36a57476-16b2-8031-ac7b-f3d8209c1c6c" class="" dir="auto">
 </p><p id="36a57476-16b2-809a-a1e7-d0d6ac7229b4" class="" dir="auto">이러면 bandit 접속에 성공한겁니다. 근데 비밀번호를 입력하라고 적혀있죠?</p><p id="36a57476-16b2-8005-8e56-e940d84046a9" class="" dir="auto">
 </p><p id="36a57476-16b2-801a-8c23-eb49a26b1219" class="" dir="auto">맨 처음에 봤던 overthewire Level 0 페이지를 보시면 </p><p id="36a57476-16b2-80fc-bace-f0b291da82a1" class="" dir="auto">
-</p><figure id="36a57476-16b2-80ae-9162-e4159b1ca08d" class="image" data-notion-image="Level%200/image%205.png" dir="ltr"><a href="../../assets/notion/af61bcb91c.png"><img src="../../assets/notion/af61bcb91c.png"></a></figure><p id="3f157476-16b2-80a1-a7d2-c661414eae55" class="" dir="auto">
+</p><figure id="36a57476-16b2-80ae-9162-e4159b1ca08d" class="image" data-notion-image="Level%200/image%205.png" dir="ltr"><a href="/assets/notion/af61bcb91c.png"><img src="/assets/notion/af61bcb91c.png"></a></figure><p id="3f157476-16b2-80a1-a7d2-c661414eae55" class="" dir="auto">
 </p><p id="36a57476-16b2-8017-98c6-fb4cbbc1c181" class="" dir="auto">
 </p><p id="36a57476-16b2-803d-a2e2-dc62f2c59cfd" class="" dir="auto">password is bandit0 이라고 되어있죠?</p><p id="36a57476-16b2-80ff-ba09-fb2654efdaab" class="" dir="auto">
 </p><p id="36a57476-16b2-8057-a05c-e07fe8c443e6" class="" dir="auto">  cmd에 bandit0 이라고 치시면 됩니다. (<strong>주의사항: 비밀번호를 입력하면 보이지 않습니다 그러니까 천천히 입력하시거나 복붙하시는걸 추천드립니다.</strong>)</p><p id="36a57476-16b2-8069-bb0e-e5ea1f08d5a7" class="" dir="auto">
-</p><figure id="36a57476-16b2-8066-8669-e5de084cbf5e" class="image" data-notion-image="Level%200/image%206.png" dir="ltr"><a href="../../assets/notion/b394a07111.png"><img src="../../assets/notion/b394a07111.png"></a></figure><p id="36a57476-16b2-8072-884e-c1e03e20c521" class="" dir="auto">
+</p><figure id="36a57476-16b2-8066-8669-e5de084cbf5e" class="image" data-notion-image="Level%200/image%206.png" dir="ltr"><a href="/assets/notion/b394a07111.png"><img src="/assets/notion/b394a07111.png"></a></figure><p id="36a57476-16b2-8072-884e-c1e03e20c521" class="" dir="auto">
 </p><p id="36a57476-16b2-80f7-b85b-c303f034d12f" class="" dir="auto">이러면 정상적으로 bandit0 에 들어온겁니다. 그리고 overthewire 사이트에서 Level 0 → Level 1을 눌러서 어떤 명령어를 사용해서 푸는지 참고 할 수 있습니다.</p><p id="36a57476-16b2-80bf-a1e8-fe82ae00819d" class="" dir="auto">
-</p><figure id="36a57476-16b2-80d6-a3fb-de1c7cdf7d4b" class="image" data-notion-image="Level%200/image%207.png" dir="ltr"><a href="../../assets/notion/308ba60525.png"><img src="../../assets/notion/308ba60525.png"></a></figure><p id="3f157476-16b2-80f8-8055-e7d643f138bc" class="" dir="auto">
+</p><figure id="36a57476-16b2-80d6-a3fb-de1c7cdf7d4b" class="image" data-notion-image="Level%200/image%207.png" dir="ltr"><a href="/assets/notion/308ba60525.png"><img src="/assets/notion/308ba60525.png"></a></figure><p id="3f157476-16b2-80f8-8055-e7d643f138bc" class="" dir="auto">
 </p><p id="36a57476-16b2-80ff-b1cf-ffa7de0a46df" class="" dir="auto">
 </p><p id="36a57476-16b2-806b-965c-cc5ccabd770b" class="" dir="auto">일단 ls 를 입력해보겠습니다.</p><p id="36a57476-16b2-807f-8eaa-ca5909542b1e" class="" dir="auto">
-</p><figure id="36a57476-16b2-80a8-a9c6-ee2ad8751a1a" class="image" data-notion-image="Level%200/image%208.png" dir="ltr"><a href="../../assets/notion/abfbb46e3c.png"><img src="../../assets/notion/abfbb46e3c.png"></a></figure><p id="36a57476-16b2-80a7-9a7b-d697de0a4b79" class="" dir="auto">
+</p><figure id="36a57476-16b2-80a8-a9c6-ee2ad8751a1a" class="image" data-notion-image="Level%200/image%208.png" dir="ltr"><a href="/assets/notion/abfbb46e3c.png"><img src="/assets/notion/abfbb46e3c.png"></a></figure><p id="36a57476-16b2-80a7-9a7b-d697de0a4b79" class="" dir="auto">
 </p><p id="36a57476-16b2-80b8-b3e3-f9fb856489b6" class="" dir="auto">이렇게 readme 파일이 보입니다 cat 명령어로 읽어보겠습니다.</p><p id="36a57476-16b2-80a5-9d29-eb9fa61b83ee" class="" dir="auto">
-</p><figure id="36a57476-16b2-80e2-a309-c1e70ff91790" class="image" data-notion-image="Level%200/image%209.png" dir="ltr"><a href="../../assets/notion/4cb558ba30.png"><img src="../../assets/notion/4cb558ba30.png"></a></figure><p id="36a57476-16b2-807e-b307-e69a26002388" class="" dir="auto">
+</p><figure id="36a57476-16b2-80e2-a309-c1e70ff91790" class="image" data-notion-image="Level%200/image%209.png" dir="ltr"><a href="/assets/notion/4cb558ba30.png"><img src="/assets/notion/4cb558ba30.png"></a></figure><p id="36a57476-16b2-807e-b307-e69a26002388" class="" dir="auto">
 </p><p id="36a57476-16b2-8013-8b88-d2bed1125c3c" class="" dir="auto">그러면 이렇게 다음 레벨(Level 1)로 가는 비밀번호를 획득하게 됩니다. 아까 Level 0 → Level 1 페이지에서 봤던거 처럼 로컬 환경에 비밀번호를 저장해 두시는걸 추천드립니다. 그렇지 않으면 다음에 풀때 다시 풀어야 하니까요.</p><p id="36a57476-16b2-80a2-82b4-ec73cf78935c" class="" dir="auto">
 </p><p id="36a57476-16b2-80ec-b6d2-d59e8a75d0d6" class="" dir="auto">Level 0 → Level 1 비밀번호</p><p id="3f157476-16b2-802e-b44f-f69029bda9b7" class="" dir="auto">
 </p><p id="36a57476-16b2-802c-af7e-e5c99120cc38" class="" dir="auto">

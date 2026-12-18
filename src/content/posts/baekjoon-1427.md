@@ -1,8 +1,8 @@
 ---
-title: "백준 1427 소트인사이드 풀이"
+title: "소트인사이드"
 description: "숫자의 각 자릿수를 내림차순으로 정렬해 다시 출력한다."
 category: "Baekjoon"
-tags: ["백준", "정렬", "문자열", "Python"]
+tags: ["백준", "1427", "정렬", "문자열", "Python"]
 createdAt: "2026-11-03"
 updatedAt: "2026-11-03"
 draft: false

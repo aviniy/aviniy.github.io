@@ -1,7 +1,7 @@
 ---
-title: Dreamhack ByteCaesar
+title: ByteCaesar
 description: 카이사르 암호 문제 풀이
-category: Dreamhack Crypto
+category: Dreamhack
 tags:
   - Dreamhack
   - Crypto

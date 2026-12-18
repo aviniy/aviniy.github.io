@@ -1,8 +1,8 @@
 ---
-title: "백준 1032 파일 이름 패턴 풀이"
+title: "명령 프롬프트"
 description: "여러 파일 이름의 같은 위치를 비교해 공통 패턴을 찾는 문자열 문제."
 category: "Baekjoon"
-tags: ["백준", "문자열", "구현", "Python"]
+tags: ["백준", "1032", "파일 이름 패턴", "문자열", "구현", "Python"]
 createdAt: "2026-11-03"
 updatedAt: "2026-11-03"
 draft: false

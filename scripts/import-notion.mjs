@@ -5,7 +5,7 @@ import JSZip from 'jszip';
 import { JSDOM } from 'jsdom';
 import createDOMPurify from 'dompurify';
 import * as cheerio from 'cheerio';
-import { allCategoryNames } from '../src/config/categories.js';
+import { legacyCategories, postPath } from '../src/config/categories.js';
 
 const root = process.cwd();
 const imports = path.join(root, 'imports');
@@ -23,16 +23,24 @@ const hash = text => crypto.createHash('sha256').update(text).digest('hex').slic
 const yaml = value => JSON.stringify(value);
 const date = new Date().toISOString().slice(0,10);
 const plainName = value => value.replace(/\s+[0-9a-f]{32}(?=\.html?$|$)/i,'').replace(/\.html?$/i,'').trim().toLocaleLowerCase();
-const inferCategory = name => {
+const categories = new Map(legacyCategories.map(([name, category]) => [name.toLowerCase(), category]));
+const dreamhackTags = new Map(Object.entries({
+  web: 'Web', misc: 'Misc', forensic: 'Forensics', forensics: 'Forensics',
+  'system hacking': 'System Hacking', reversing: 'Reversing', reverse: 'Reversing',
+  pwnable: 'Pwnable', pawnable: 'Pwnable', crypto: 'Crypto', cryptography: 'Crypto'
+}));
+const inferClassification = name => {
   const parts = name.split('/').map(plainName);
-  if (parts.some(part => part === 'bandit' || part === 'overthewire bandit')) return 'OverTheWire Bandit';
-  if (parts.includes('dreamhack')) {
-    const types = { web: 'Web', misc: 'Misc', forensic: 'Forensics', forensics: 'Forensics', 'system hacking': 'System Hacking', reversing: 'Reversing', reverse: 'Reversing', pwnable: 'Pwnable', pawnable: 'Pwnable', crypto: 'Crypto', cryptography: 'Crypto' };
-    for (const part of parts) if (types[part]) return `Dreamhack ${types[part]}`;
-    return 'Dreamhack';
+  const dreamhack = parts.findIndex(part => categories.get(part) === 'Dreamhack');
+  if (dreamhack !== -1) {
+    const tag = parts.slice(dreamhack).map(part => dreamhackTags.get(part.replace(/^dreamhack /,''))).find(Boolean);
+    return { category: 'Dreamhack', tags: tag ? [tag] : [] };
   }
-  for (const category of allCategoryNames().reverse()) if (parts.includes(category.toLocaleLowerCase())) return category;
-  return 'Study Notes';
+  if (parts.some(part => part === 'bandit' || part === 'overthewire bandit')) {
+    return { category: 'OverTheWire', tags: ['Bandit'] };
+  }
+  const category = parts.reverse().map(part => categories.get(part)).find(Boolean) || 'Misc';
+  return { category, tags: [] };
 };
 const findDate = ($, key) => {
   const raw = $(`meta[property="${key}"],meta[name="${key}"]`).first().attr('content');
@@ -53,7 +61,12 @@ async function processZip(zipPath) {
     if (total > MAX_TOTAL) throw new Error('압축 해제 크기가 100 MB를 초과합니다.');
   }
   const htmlFiles = files.filter(([name]) => /\.html?$/i.test(name));
-  const map = new Map(htmlFiles.map(([name]) => [name, `${slugify(path.posix.basename(name).replace(/\s+[0-9a-f]{32}(?=\.html?$)/i,'').replace(/\.html?$/i,''))}-${hash(`${path.basename(zipPath)}:${name}`)}`]));
+  const pages = new Map(htmlFiles.map(([name]) => {
+    const slug = `${slugify(path.posix.basename(name).replace(/\s+[0-9a-f]{32}(?=\.html?$)/i,'').replace(/\.html?$/i,''))}-${hash(`${path.basename(zipPath)}:${name}`)}`;
+    const { category, tags } = inferClassification(name);
+    const href = `/lab/${postPath({ id: slug, data: { category } })}/`;
+    return [name, { slug, category, tags, href }];
+  }));
   let count = 0;
   for (const [name, file] of htmlFiles) {
     const source = await file.async('string');
@@ -62,7 +75,7 @@ async function processZip(zipPath) {
     const description = $('meta[name="description"]').attr('content') || $('p').first().text().trim().slice(0,180) || title;
     const createdAt = findDate($,'article:published_time') || date;
     const updatedAt = findDate($,'article:modified_time') || date;
-    const slug = map.get(name);
+    const { slug, category, tags } = pages.get(name);
     const document = $('main').first().length ? $('main').first() : $('article').first().length ? $('article').first() : $('body').first();
     document.find('script,style,iframe,object,embed,form,link,meta').remove();
     document.find('[href],[src]').each((_,el) => {
@@ -74,12 +87,12 @@ async function processZip(zipPath) {
       const decoded = decodeURIComponent(raw.split(/[?#]/)[0]);
       const target = path.posix.normalize(path.posix.join(path.posix.dirname(name),decoded));
       if (!safe(target)) { $(el).removeAttr(attr); return; }
-      if (map.has(target)) { $(el).attr(attr, `../../posts/${map.get(target)}/`); return; }
+      if (pages.has(target)) { $(el).attr(attr, pages.get(target).href); return; }
       const entry = zip.files[target];
       if (entry && assetExt.has(path.posix.extname(target).toLowerCase())) {
         const ext = path.posix.extname(target).toLowerCase();
         const asset = `${hash(`${path.basename(zipPath)}:${target}`)}${ext}`;
-        $(el).attr(attr, `../../assets/notion/${asset}`);
+        $(el).attr(attr, `/assets/notion/${asset}`);
       } else $(el).removeAttr(attr);
     });
     document.find('input[type="checkbox"]').each((_,el)=>$(el).attr('disabled',''));
@@ -98,7 +111,7 @@ async function processZip(zipPath) {
       console.log(`${slug}: 이미 가져온 글 유지`);
       continue;
     } catch {}
-    const metadata = [`title: ${yaml(title)}`,`description: ${yaml(description)}`,`category: ${yaml(inferCategory(name))}`,`tags: []`,`createdAt: ${yaml(createdAt)}`,`updatedAt: ${yaml(updatedAt)}`,`draft: false`,`notionSource: ${yaml(`${path.basename(zipPath)}:${name}`)}`];
+    const metadata = [`title: ${yaml(title)}`,`description: ${yaml(description)}`,`category: ${yaml(category)}`,`tags: ${yaml(tags)}`,`createdAt: ${yaml(createdAt)}`,`updatedAt: ${yaml(updatedAt)}`,`draft: false`,`notionSource: ${yaml(`${path.basename(zipPath)}:${name}`)}`];
     await fs.mkdir(contentDir,{recursive:true});
     await fs.writeFile(existing,`---\n${metadata.join('\n')}\n---\n\n${clean}\n`);
     count++;

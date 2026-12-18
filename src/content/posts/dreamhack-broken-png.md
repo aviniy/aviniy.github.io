@@ -1,9 +1,10 @@
 ---
-title: Dreamhack broken-png
+title: broken-png
 description: 이미지 복구하는 워게임 풀이
-category: Dreamhack Misc
+category: Dreamhack
 tags:
   - Dreamhack
+  - Misc
   - Wargame
 createdAt: 2026-11-14
 updatedAt: 2026-11-14

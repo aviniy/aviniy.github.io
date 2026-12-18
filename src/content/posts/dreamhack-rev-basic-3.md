@@ -1,7 +1,7 @@
 ---
-title: Dreamhack rev-basic-3
+title: rev-basic-3
 description: IDA 프로그램을 이용한 리버싱 문제 풀이
-category: Dreamhack Reversing
+category: Dreamhack
 tags:
   - Dreamhack
   - Reversing

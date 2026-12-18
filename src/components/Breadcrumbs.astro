@@ -1,0 +1,25 @@
+---
+import { categoryTrail } from '../config/categories.js';
+import { categoryUrl, url } from '../lib/posts.js';
+const { category, listing = false } = Astro.props;
+const trail = categoryTrail(category);
+---
+<nav class="breadcrumbs" aria-label="현재 위치">
+  <a href={url()}>Home</a>
+  {trail.map(name => (
+    <span>
+      <span aria-hidden="true">/</span>
+      {listing && name === category ? <span aria-current="page">{name}</span> : <a href={categoryUrl(name)}>{name}</a>}
+    </span>
+  ))}
+</nav>
+
+<style>
+  .breadcrumbs, .breadcrumbs > span {
+    display: flex;
+    align-items: center;
+    gap: .35rem .65rem;
+  }
+  .breadcrumbs { flex-wrap: wrap; margin-bottom: 1rem; }
+  .breadcrumbs a:hover { color: var(--link); }
+</style>

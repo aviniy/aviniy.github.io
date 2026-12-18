@@ -1,8 +1,8 @@
 ---
 title: "Level 27 → Level 28"
 description: "Level 27 → Level 28"
-category: "OverTheWire Bandit"
-tags: []
+category: "OverTheWire"
+tags: ["Bandit"]
 createdAt: "2026-11-03"
 updatedAt: "2026-11-03"
 draft: true

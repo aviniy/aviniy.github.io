@@ -1,7 +1,7 @@
 ---
 title: "Reverse: Diagnosing LLM Reverse-Engineering Agents 논문"
 description: AI 리버스 엔지니어링 에이전트를 평가하는 방법
-category: Study Notes
+category: Paper Review
 createdAt: 2026-11-06
 updatedAt: 2026-11-07
 draft: false

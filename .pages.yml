@@ -34,30 +34,36 @@ content:
         required: true
         options:
           values:
-            - Digital Forensics
-            - OverTheWire Bandit
-            - Dreamhack Web
-            - Dreamhack Misc
-            - Dreamhack Forensics
-            - Dreamhack System Hacking
-            - Dreamhack Reversing
-            - Dreamhack Pwnable
-            - Dreamhack Crypto
-            - CTF Writeups
-            - System Security
-            - Network Security
-            - Web Security
-            - Cryptography
-            - Linux Basics
-            - Commands
-            - Shell Scripting
-            - Research
-            - Vulnerability Analysis
-            - CVE Research
-            - Security Tools
+            - Computer Science
+            - Computer Architecture
+            - Operating Systems
+            - Network
+            - Data Structures
+            - Programming
+            - C
+            - Python
+            - Assembly
+            - Algorithm
             - Baekjoon
+            - CodeTree
+            - Cybersecurity
+            - System Security
+            - Web Security
+            - Mobile Security
+            - Reverse Engineering
+            - Cryptography
+            - Digital Forensics
+            - Linux
+            - Wargame & CTF
+            - Dreamhack
+            - OverTheWire
+            - CTF Writeups
+            - Research
+            - Threat Analysis
+            - Vulnerability Research
+            - Paper Review
+            - Projects
             - Misc
-            - Study Notes
       - name: tags
         label: 태그
         type: string

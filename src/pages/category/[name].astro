@@ -1,6 +1,10 @@
 ---
-import { allCategoryNames } from '../../config/categories.js';
-import { url } from '../../lib/posts.js';
-export function getStaticPaths(){return allCategoryNames().map(name=>({params:{name}}))}
-return Astro.redirect(url(`category/${encodeURIComponent(Astro.params.name)}/`), 301);
+import { legacyCategories } from '../../config/categories.js';
+import { categoryUrl } from '../../lib/posts.js';
+import LegacyRedirect from '../../components/LegacyRedirect.astro';
+
+export function getStaticPaths() {
+  return legacyCategories.map(([name, target]) => ({ params: { name }, props: { target } }));
+}
 ---
+<LegacyRedirect href={categoryUrl(Astro.props.target)} />

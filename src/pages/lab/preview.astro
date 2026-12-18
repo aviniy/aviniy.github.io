@@ -29,6 +29,7 @@ const placeholderDate = new Date('2000-01-01');
 </style>
 <script>
   import DOMPurify from 'dompurify';
+  import { allCategoryNames, categoryTrail } from '../../config/categories.js';
   import katex from 'katex';
   import { articleTypography } from '../../lib/article-typography.js';
 
@@ -53,10 +54,11 @@ const placeholderDate = new Date('2000-01-01');
     themeSelect.disabled = true;
 
     article.querySelector('h1')!.textContent = draft.title || '제목 없는 글';
-    article.querySelector('#preview-category')!.textContent = draft.category || '';
+    article.querySelector('#preview-category')!.textContent = allCategoryNames().includes(draft.category)
+      ? categoryTrail(draft.category).join(' / ') : draft.category || '';
     const intro = article.querySelector<HTMLElement>('.entry-intro')!;
     intro.textContent = draft.description || '';
-    intro.hidden = !intro.textContent;
+    intro.hidden = !intro.textContent || draft.description === draft.title;
     const tags = article.querySelector<HTMLElement>('.entry-tags')!;
     tags.replaceChildren();
     for (const tag of Array.isArray(draft.tags) ? draft.tags : []) {

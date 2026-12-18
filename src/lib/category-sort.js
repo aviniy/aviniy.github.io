@@ -11,12 +11,12 @@ export function sortPostsByUpdated(posts) {
   return [...posts].sort((a, b) => {
     const dateDifference = b.data.updatedAt - a.data.updatedAt;
     if (dateDifference) return dateDifference;
-    if (a.data.category === 'OverTheWire Bandit' && b.data.category === 'OverTheWire Bandit') return compareBanditPosts(a, b);
+    if (a.data.category === 'OverTheWire' && b.data.category === 'OverTheWire') return compareBanditPosts(a, b);
     return 0;
   });
 }
 
 export function sortCategoryPosts(posts, category) {
-  if (category !== 'OverTheWire Bandit') return posts;
+  if (category !== 'OverTheWire') return posts;
   return [...posts].sort(compareBanditPosts);
 }

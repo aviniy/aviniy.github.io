@@ -1,6 +1,9 @@
 ---
 import { allPosts, postUrl } from '../../lib/posts.js';
-export async function getStaticPaths(){return (await allPosts()).map(post=>({params:{id:post.id},props:{post}}))}
-const { post } = Astro.props;
-return Astro.redirect(postUrl(post), 301);
+import LegacyRedirect from '../../components/LegacyRedirect.astro';
+
+export async function getStaticPaths() {
+  return (await allPosts()).map(post => ({ params: { id: post.id }, props: { href: postUrl(post) } }));
+}
 ---
+<LegacyRedirect href={Astro.props.href} />

@@ -6,7 +6,7 @@ const { posts = [], sortable = false } = Astro.props;
   {posts.length ? posts.map(post => (
     <a class="post-row" href={postUrl(post)} data-created-at={sortable ? post.data.createdAt.getTime() : undefined}>
       <strong>{post.data.title}</strong>
-      {post.data.description && <p>{post.data.description}</p>}
+      {post.data.description && post.data.description !== post.data.title && <p>{post.data.description}</p>}
       <div class="post-row-meta">
         <span>{post.data.category}</span>
         <time datetime={post.data.createdAt.toISOString()}>{date(post.data.createdAt)}</time>

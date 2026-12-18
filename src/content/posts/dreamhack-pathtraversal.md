@@ -1,7 +1,7 @@
 ---
-title: Dreamhack pathtraversal 풀이
+title: pathtraversal
 description: 사용자 입력으로 내부 API 요청 경로를 조작해 localhost 접근 제한을 우회하는 문제.
-category: Dreamhack Web
+category: Dreamhack
 tags:
   - WebHacking
   - Web
@@ -118,7 +118,7 @@ application = app # app.run(host='0.0.0.0', port=8000)
 
 ![guest 사용자 정보 조회 결과](/images/image-3.png)
 
-화면에는 `guest`를 입력했지만, 내부 API에서 사용하는 사용자 키는 문자열 `'0'`이다. 이름을 키로 바꾸는 처리는 위 Python 코드가 아니라 폼의 JavaScript에서 이루어진다. 앞서 같은 문제를 정리한 [풀이](/lab/posts/dreamhack-index-path-traversal/)에도 다음 코드가 기록되어 있다.
+화면에는 `guest`를 입력했지만, 내부 API에서 사용하는 사용자 키는 문자열 `'0'`이다. 이름을 키로 바꾸는 처리는 위 Python 코드가 아니라 폼의 JavaScript에서 이루어진다. 앞서 같은 문제를 정리한 [풀이](/lab/wargame-ctf/dreamhack/index-path-traversal/)에도 다음 코드가 기록되어 있다.
 
 ```javascript
 const users = {

@@ -1,7 +1,7 @@
 ---
-title: "Dreamhack Session_Basic 풀이"
+title: "Session_Basic"
 description: "노출된 관리자 세션 ID로 인증을 우회하는 Dreamhack 문제 풀이."
-category: "Dreamhack Web"
+category: "Dreamhack"
 tags: ["Dreamhack","Web","Session Hijacking"]
 createdAt: "2026-11-05"
 updatedAt: "2026-11-05"

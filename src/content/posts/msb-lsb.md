@@ -1,7 +1,7 @@
 ---
 title: 이진법, 비트, 바이트, 빅 엔디안, 리틀 엔디안, MSB와 LSB
 description: 컴퓨터 기초 공부
-category: Study Notes
+category: Computer Architecture
 createdAt: 2026-11-07
 updatedAt: 2026-11-07
 draft: false

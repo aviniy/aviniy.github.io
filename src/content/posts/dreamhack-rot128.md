@@ -1,7 +1,7 @@
 ---
-title: Dreamhack ROT128 풀이
+title: ROT128
 description: DH ROT128 풀이
-category: Dreamhack Crypto
+category: Dreamhack
 tags:
   - Dreamhack
   - Crypto
