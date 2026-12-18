@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-18T11:24:17.798Z",
+  "updatedAt": "2026-12-18T17:42:50.690Z",
   "items": [
+    {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T15:00:10.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "source": "The Hacker News",
+      "date": "2026-12-18T12:02:23.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "source": "The Hacker News",
+      "date": "2026-12-18T11:37:38.000Z",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+    },
+    {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "source": "The Hacker News",
+      "date": "2026-12-18T11:25:19.000Z",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T11:24:48.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+    },
     {
       "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
       "source": "The Hacker News",
@@ -90,36 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-17T17:32:37.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-    },
-    {
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T16:38:25.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
-    },
-    {
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T15:29:51.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
-    },
-    {
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T15:01:11.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
-    },
-    {
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "source": "The Hacker News",
-      "date": "2026-12-17T14:55:00.000Z",
-      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
-    },
-    {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "source": "The Hacker News",
-      "date": "2026-12-17T14:49:19.000Z",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
     }
   ]
 }
