@@ -1,6 +1,6 @@
 ---
 title: "Aviniy's Lab에 오신 것을 환영합니다"
-description: "정보보안 학습 내용을 정리하는 공간입니다."
+description: "정보보안 학습 내용을 정리하는 공간입니다"
 category: "Misc"
 tags: ["안내"]
 createdAt: 2026-11-03

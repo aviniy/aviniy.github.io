@@ -1,6 +1,6 @@
 ---
 title: "rev-basic-0"
-description: "문자열과 디스어셈블 결과로 입력 검증 로직을 분석한다."
+description: "문자열과 디스어셈블 결과로 입력 검증 로직을 분석한다"
 category: "Dreamhack"
 tags: ["Dreamhack","Reversing"]
 createdAt: "2026-11-03"

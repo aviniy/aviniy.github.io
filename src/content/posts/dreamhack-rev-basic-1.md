@@ -1,6 +1,6 @@
 ---
 title: "rev-basic-1"
-description: "바이트별 상수 비교를 읽고 정답 문자열을 복원한다."
+description: "바이트별 상수 비교를 읽고 정답 문자열을 복원한다"
 category: "Dreamhack"
 tags: ["Dreamhack","Reversing"]
 createdAt: "2026-11-03"

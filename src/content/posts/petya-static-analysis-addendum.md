@@ -1,6 +1,6 @@
 ---
 title: "Petya.A 정적 분석 Addendum"
-description: "Petya.A 샘플의 PE 구조와 정적 분석 단서를 정리한 보충 기록."
+description: "Petya.A 샘플의 PE 구조와 정적 분석 단서를 정리한 보충 기록"
 category: "Digital Forensics"
 tags: ["Petya","랜섬웨어","디지털 포렌식","NTFS"]
 createdAt: "2026-11-03"

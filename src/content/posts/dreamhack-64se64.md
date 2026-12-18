@@ -1,6 +1,6 @@
 ---
 title: "64se64"
-description: "HTML에서 인코딩된 문자열을 찾아 복호화하는 Dreamhack 문제 풀이."
+description: "HTML에서 인코딩된 문자열을 찾아 복호화하는 Dreamhack 문제 풀이"
 category: "Dreamhack"
 tags: ["Dreamhack","Web","Encoding"]
 createdAt: "2026-11-05"

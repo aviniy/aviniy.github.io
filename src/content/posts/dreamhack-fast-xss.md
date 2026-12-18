@@ -1,6 +1,6 @@
 ---
 title: "Fast_XSS"
-description: "응답 헤더 검증 오류와 관리자 봇을 이용한 XSS 문제 풀이."
+description: "응답 헤더 검증 오류와 관리자 봇을 이용한 XSS 문제 풀이"
 category: "Dreamhack"
 tags: ["Dreamhack","Web","XSS"]
 createdAt: "2026-11-05"

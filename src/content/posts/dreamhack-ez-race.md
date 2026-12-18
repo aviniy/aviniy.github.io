@@ -1,6 +1,6 @@
 ---
 title: "ez_race"
-description: "1~100의 동시 요청으로 레이스 조건을 이용하는 Dreamhack 문제 풀이."
+description: "1~100의 동시 요청으로 레이스 조건을 이용하는 Dreamhack 문제 풀이"
 category: "Dreamhack"
 tags: ["Dreamhack","Web","Race Condition"]
 createdAt: "2026-11-05"

@@ -1,6 +1,6 @@
 ---
 title: EveryLock Project 소개
-description: 로그인 오류 응답 차이와 계정 잠금 정책을 분석하고 로컬 시뮬레이터로 검토한 전체 기록.
+description: 로그인 오류 응답 차이와 계정 잠금 정책을 분석하고 로컬 시뮬레이터로 검토한 전체 기록
 category: Projects
 tags:
   - EveryLock

@@ -1,6 +1,6 @@
 ---
 title: 갤럭시 A 퀀텀으로 홈 서버 만들기
-description: Termux에 Nginx, Python, SQLite, OpenSSH를 올렸다. 폰을 재부팅하고 서버가 다시 응답할 때까지 평균 84초가 걸린 과정을 부팅 로그로 따라가 봤다.
+description: Termux에 Nginx, Python, SQLite, OpenSSH를 올린 뒤 폰을 재부팅하고 서버가 다시 응답할 때까지 평균 84초가 걸린 과정을 부팅 로그로 따라가 봤다
 category: Projects
 tags:
   - Android

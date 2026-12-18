@@ -1,6 +1,6 @@
 ---
 title: "Index Path Traversal"
-description: "클라이언트 측 변환을 우회하고 경로 탐색 취약점을 확인한다."
+description: "클라이언트 측 변환을 우회하고 경로 탐색 취약점을 확인한다"
 category: "Dreamhack"
 tags: ["Dreamhack","Web","Path Traversal"]
 createdAt: "2026-11-03"

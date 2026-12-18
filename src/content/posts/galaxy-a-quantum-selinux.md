@@ -1,6 +1,6 @@
 ---
 title: 공기계로 SELinux 뚫기
-description: 갤럭시 A 퀀텀에 시험 커널을 올렸다가 8분 동안 패닉 기록이 14건 쌓였다. 국내판 소스를 구해 다시 빌드한 뒤에도 Enforcing이 남아 있던 이유를 부팅 인수와 init에서 찾아봤다.
+description: 갤럭시 A 퀀텀에 시험 커널을 올렸다가 8분 동안 패닉 기록이 14건 쌓였고, 국내판 소스를 구해 다시 빌드한 뒤에도 Enforcing이 남아 있던 이유를 부팅 인수와 init에서 찾아봤다
 category: Projects
 tags:
   - Android

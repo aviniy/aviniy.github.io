@@ -1,6 +1,6 @@
 ---
 title: "Petya.A VM 감염 분석 및 복구 시도"
-description: "격리 VM에서 Petya.A 감염 흔적을 분석하고 MBR·NTFS 복구를 시도한 기록."
+description: "격리 VM에서 Petya.A 감염 흔적을 분석하고 MBR·NTFS 복구를 시도한 기록"
 category: "Digital Forensics"
 tags: ["Petya","랜섬웨어","디지털 포렌식","NTFS"]
 createdAt: "2026-11-03"

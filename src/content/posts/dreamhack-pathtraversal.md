@@ -1,6 +1,6 @@
 ---
 title: pathtraversal
-description: 사용자 입력으로 내부 API 요청 경로를 조작해 localhost 접근 제한을 우회하는 문제.
+description: 사용자 입력으로 내부 API 요청 경로를 조작해 localhost 접근 제한을 우회하는 문제
 category: Dreamhack
 tags:
   - WebHacking

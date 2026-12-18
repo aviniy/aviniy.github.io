@@ -1,6 +1,6 @@
 ---
 title: One UI 7 Popup View 투명도 복구 POC
-description: 숨겨진 투명도 UI를 복구하고 task surface에 alpha를 적용한 LSPosed 실험 전체 기록.
+description: 숨겨진 투명도 UI를 복구하고 task surface에 alpha를 적용한 LSPosed 실험 전체 기록
 category: Projects
 tags:
   - Android

@@ -1,8 +1,8 @@
 ---
-title: "팩토리얼 0의 개수"
-description: "팩토리얼 끝의 0을 만들 수 있는 5의 인수를 세는 수학 문제."
+title: "백준 1676번"
+description: "팩토리얼 끝의 0을 만들 수 있는 5의 인수를 세는 수학 문제"
 category: "Baekjoon"
-tags: ["백준", "1676", "수학", "Python"]
+tags: ["백준", "1676", "팩토리얼 0의 개수", "수학", "Python"]
 createdAt: "2026-11-03"
 updatedAt: "2026-11-03"
 draft: false

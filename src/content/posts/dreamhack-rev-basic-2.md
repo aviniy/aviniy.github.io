@@ -1,6 +1,6 @@
 ---
 title: "rev-basic-2"
-description: "정수 배열에 저장된 ASCII 값을 분석해 입력값을 복원한다."
+description: "정수 배열에 저장된 ASCII 값을 분석해 입력값을 복원한다"
 category: "Dreamhack"
 tags: ["Dreamhack","Reversing"]
 createdAt: "2026-11-03"

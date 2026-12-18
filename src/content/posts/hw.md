@@ -1,6 +1,6 @@
 ---
 title: 메모리와 포인터
-description: RAX에 0x1000이 들어 있다. 이게 그냥 4096인지, 메모리 주소인지 어떻게 구분할까?
+description: RAX에 들어 있는 0x1000이 그냥 4096인지, 메모리 주소인지 어떻게 구분할까?
 category: Computer Architecture
 tags:
   - Memory
