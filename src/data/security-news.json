@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-18T05:16:51.487Z",
+  "updatedAt": "2026-12-18T11:24:17.798Z",
   "items": [
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "source": "The Hacker News",
+      "date": "2026-12-18T11:13:35.000Z",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T10:20:40.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+    },
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T09:16:32.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "source": "The Hacker News",
+      "date": "2026-12-18T08:56:08.000Z",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T08:13:51.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "source": "The Hacker News",
+      "date": "2026-12-18T06:04:58.000Z",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "source": "The Hacker News",
+      "date": "2026-12-18T06:00:54.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "source": "The Hacker News",
+      "date": "2026-12-18T05:21:43.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "source": "The Hacker News",
+      "date": "2026-12-18T05:21:26.000Z",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "source": "The Hacker News",
+      "date": "2026-12-18T05:18:19.000Z",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    },
     {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "source": "BleepingComputer",
@@ -60,66 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-17T14:49:19.000Z",
       "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
-    },
-    {
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T14:27:54.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
-    },
-    {
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "source": "The Hacker News",
-      "date": "2026-12-17T14:24:20.000Z",
-      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
-    },
-    {
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "source": "The Hacker News",
-      "date": "2026-12-17T13:51:19.000Z",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
-    },
-    {
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T13:24:48.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
-    },
-    {
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "source": "The Hacker News",
-      "date": "2026-12-17T12:57:41.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
-    },
-    {
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "source": "The Hacker News",
-      "date": "2026-12-17T12:40:00.000Z",
-      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
-    },
-    {
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T12:21:42.000Z",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
-    },
-    {
-      "title": "Inductive Automation Ignition",
-      "source": "CISA",
-      "date": "2026-12-17T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
-    },
-    {
-      "title": "Lantronix Inc. EDS5000",
-      "source": "CISA",
-      "date": "2026-12-17T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
-    },
-    {
-      "title": "DPS Telecom NetGuardian832-G5",
-      "source": "CISA",
-      "date": "2026-12-17T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
     }
   ]
 }
