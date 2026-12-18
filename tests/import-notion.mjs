@@ -73,6 +73,19 @@ updatedAt: "2026-01-01"
 포인터에는 메모리 주소가 저장됩니다.
 `,{encoding:'utf8',flag:'wx'});
 
+  const problems = [
+    { id: '1000', title: '백준 1000번', slug: '', path: '1000' },
+    { id: '백준-1002번', title: '백준 1002번', slug: '  ', path: '1002' },
+    { id: 'original', title: '백준 1001번', slug: 'Easy Sum.md', path: 'easy-sum' },
+  ];
+  for (const { id, title, slug } of problems) {
+    const frontmatter = [
+      '---', 'title: "' + title + '"', 'category: Baekjoon', 'urlSlug: "' + slug + '"',
+      'createdAt: "2026-01-01"', 'updatedAt: "2026-01-01"', '---', '', title,
+    ].join('\n');
+    await fs.writeFile(path.join(postsDir,id + '.md'),frontmatter,{encoding:'utf8',flag:'wx'});
+  }
+
   const build = spawnSync(process.execPath,[path.join(project,'node_modules/astro/bin/astro.mjs'),'build'],{cwd:root,encoding:'utf8'});
   assert.equal(build.status,0,build.stderr || build.stdout);
   const categoryUrl = '/lab/computer-science/computer-architecture/';
@@ -108,6 +121,22 @@ updatedAt: "2026-01-01"
   }
   const sitemap = await fs.readFile(path.join(root,'dist','sitemap-0.xml'),'utf8');
   assert.ok(sitemap.includes(target));
+
+  const base = '/lab/programming/algorithm/baekjoon/';
+  const results = JSON.parse(search('#search-data').text());
+  const readProblem = async id => load(await fs.readFile(path.join(root,'dist',base,id,'index.html'),'utf8'));
+  for (const { title, path: slug } of problems) {
+    const url = base + slug + '/';
+    const post = await readProblem(slug);
+    assert.equal(post('article h1').text().trim(),title);
+    assert.equal(new URL(post('link[rel="canonical"]').attr('href')).pathname,url);
+    assert.equal(results.find(item => item.title === title)?.url,url);
+    assert.ok(sitemap.includes(url));
+  }
+  const original = await readProblem('original');
+  assert.equal(original('script[data-href]').attr('data-href'),base + 'easy-sum/');
+  assert.equal(new URL(original('link[rel="canonical"]').attr('href')).pathname,base + 'easy-sum/');
+  assert.ok(!sitemap.includes(base + 'original/'));
   assert.doesNotMatch(sitemap, /\/(?:posts|category)\//);
   console.log('Notion ZIP import verified');
 } finally {

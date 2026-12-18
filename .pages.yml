@@ -65,6 +65,11 @@ content:
             - { value: Paper Review, parent: Research }
             - Projects
             - Misc
+      - name: urlSlug
+        label: 글 주소 (선택)
+        type: string
+        options:
+          labSlug: true
       - name: tags
         label: 태그
         type: string
