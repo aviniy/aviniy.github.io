@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-18T17:42:50.690Z",
+  "updatedAt": "2026-12-18T21:57:01.024Z",
   "items": [
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T21:11:31.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T20:12:09.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T19:54:51.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "source": "The Hacker News",
+      "date": "2026-12-18T17:45:31.000Z",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "source": "The Hacker News",
+      "date": "2026-12-18T17:44:35.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
     {
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "source": "BleepingComputer",
@@ -12,6 +42,12 @@
       "source": "The Hacker News",
       "date": "2026-12-18T12:02:23.000Z",
       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    },
+    {
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "date": "2026-12-18T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     },
     {
       "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
@@ -84,42 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-18T05:21:26.000Z",
       "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-    },
-    {
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "source": "The Hacker News",
-      "date": "2026-12-18T05:18:19.000Z",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
-    },
-    {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T20:19:23.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
-    },
-    {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "source": "The Hacker News",
-      "date": "2026-12-17T19:48:21.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
-    },
-    {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T19:24:00.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-    },
-    {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "source": "The Hacker News",
-      "date": "2026-12-17T18:55:47.000Z",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
-    },
-    {
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T17:32:37.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
     }
   ]
 }
