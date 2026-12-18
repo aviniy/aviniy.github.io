@@ -1,79 +1,66 @@
 ---
 import PersonalLayout from '../layouts/PersonalLayout.astro';
 import PersonalNav from '../components/PersonalNav.astro';
+import PersonalSocials from '../components/PersonalSocials.astro';
 import HeartCursor from '../components/HeartCursor.astro';
 import { rootUrl } from '../lib/posts.js';
 import '../styles/aboutme.css';
+
+const favorites = [
+  {
+    title: 'ぼっち・ざ・ろっく！',
+    english: 'Bocchi the Rock!',
+    // https://bocchi.rocks/tv/story/?id=05  ©はまじあき／芳文社・アニプレックス
+    image: 'bocchi-live.jpg',
+    alt: '무대에서 기타를 든 고토 히토리',
+    theme: 'bocchi',
+    action: '봇치 테마 적용',
+  },
+  {
+    title: 'デート・ア・ライブ',
+    english: 'Date A Live',
+    // https://date-a-live4th-anime.com/story/story-10.html  ©2021 橘公司・つなこ／KADOKAWA／「デート・ア・ライブⅣ」製作委員会
+    image: 'kurumi-red.jpg',
+    alt: '붉은빛 속에서 웃는 토키사키 쿠루미',
+    theme: 'kurumi',
+    action: '쿠루미 테마 적용',
+  },
+];
 ---
 <PersonalLayout title="About Me | aviniy.exe" description="aviniy의 소개와 관심사">
   <HeartCursor />
-  <main class="about-page">
+  <div class="about-page">
     <PersonalNav />
 
-    <div class="about-wrap">
+    <main class="about-wrap">
       <section class="profile" aria-labelledby="about-title">
-        <div class="profile-copy">
-          <p class="section-index">PROFILE</p>
-          <h1 id="about-title">About Me</h1>
-          <p class="nickname">aviniy</p>
-          <p class="profile-intro">University Freshman<br />he/him · INTP</p>
-          <ul class="profile-meta" aria-label="추가 정보">
-            <li>대학생</li>
-            <li>정보보안 공부 중</li>
-          </ul>
+        <div class="profile-image">
+          <img src={rootUrl('images/ryo-favicon.jpg')} alt="" width="720" height="720" />
+          <img src={rootUrl('images/kurumi-profile.jpg')} alt="" width="720" height="720" />
         </div>
-        <figure class="profile-image">
-          <img src={rootUrl('images/kurumi-profile.jpg')} alt="aviniy 프로필 이미지" width="720" height="720" />
-        </figure>
+        <header class="profile-heading">
+          <h1 id="about-title">aviniy</h1>
+          <p class="profile-meta" lang="en">he/him <span>/</span> INTP</p>
+        </header>
+        <p class="profile-intro" id="what-i-do">리눅스와 정보보안의 기초를 공부하는 입문자입니다.</p>
+        <PersonalSocials showLabels />
       </section>
 
-      <section class="about-section" aria-labelledby="what-i-do">
-        <header class="section-heading">
-          <span>01</span>
-          <h2 id="what-i-do">WHAT I DO</h2>
-        </header>
-        <div class="interest-list">
-          <article><h3>Cybersecurity</h3><p>정보보안 공부</p></article>
-          <article><h3>Linux</h3><p>리눅스 공부 및 실습</p></article>
-          <article><h3>Wargame</h3><p>워게임 문제 풀기</p></article>
-        </div>
-      </section>
-
-      <section class="about-section" aria-labelledby="favorite-anime">
-        <header class="section-heading">
-          <span>02</span>
-          <h2 id="favorite-anime">FAVORITE ANIME</h2>
-        </header>
+      <section class="favorites" aria-labelledby="favorite-anime">
+        <h2 id="favorite-anime">좋아하는 애니</h2>
         <div class="anime-grid">
-          <article class="anime-item">
-            <div class="anime-art"><img src={rootUrl('images/anime-bocchi-the-rock.png')} alt="봇치 더 록 공식 비주얼" width="1200" height="630" /></div>
-            <h3 lang="ja">ぼっち・ざ・ろっく！</h3>
-            <p>Bocchi the Rock!</p>
-          </article>
-          <article class="anime-item">
-            <div class="anime-art anime-art-date"><img src={rootUrl('images/anime-date-a-live.jpg')} alt="데이트 어 라이브 V 공식 키 비주얼" width="1920" height="2717" /></div>
-            <h3 lang="ja">デート・ア・ライブ</h3>
-            <p>Date A Live</p>
-          </article>
+          {favorites.map(({ title, english, image, alt, theme, action }) => (
+            <figure class="anime-item">
+              <img src={rootUrl('images/' + image)} alt={alt} width="1200" height="675" />
+              <figcaption>
+                <span lang="ja">{title}</span>
+                <span lang="en">{english}</span>
+              </figcaption>
+              <button type="button" data-personal-theme-choice={theme} aria-label={action} title={action} hidden></button>
+            </figure>
+          ))}
         </div>
       </section>
-
-      <section class="about-section links-section" aria-labelledby="about-links">
-        <header class="section-heading">
-          <span>03</span>
-          <h2 id="about-links">LINKS</h2>
-        </header>
-        <nav class="about-links" aria-label="aviniy 링크">
-          <a href="https://github.com/aviniy" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
-          <a href="https://www.instagram.com/aviniyy/" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a>
-          <button id="about-discord" type="button">Discord <span>@aviniyy</span></button>
-          <a href={rootUrl('lab/')}>Aviniy's Lab <span>→</span></a>
-        </nav>
-        <p id="about-link-status" class="sr-status" aria-live="polite"></p>
-      </section>
-    </div>
-  </main>
-  <script is:inline>
-    const discord=document.querySelector('#about-discord'),status=document.querySelector('#about-link-status');discord?.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('@aviniyy');status.textContent='Discord @aviniyy 복사됨'}catch{status.textContent='Discord · @aviniyy'}setTimeout(()=>status.textContent='',1800)});
-  </script>
+    </main>
+  </div>
 </PersonalLayout>

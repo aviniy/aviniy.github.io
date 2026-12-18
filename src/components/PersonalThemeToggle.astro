@@ -17,6 +17,7 @@
     const syncButtons = () => {
       document.querySelectorAll('[data-personal-theme-choice]').forEach(button => {
         button.setAttribute('aria-pressed', String(button.dataset.personalThemeChoice === root.dataset.personalTheme));
+        button.hidden = false;
       });
       document.querySelectorAll('.personal-theme-switch').forEach(control => { control.hidden = false; });
     };
@@ -41,5 +42,7 @@
       try { apply(localStorage.getItem(key)); } catch { syncButtons(); }
     });
     syncButtons();
+    // Theme choices in the page content follow the navigation in document order.
+    document.addEventListener('DOMContentLoaded', syncButtons, { once: true });
   })();
 </script>

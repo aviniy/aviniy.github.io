@@ -50,7 +50,6 @@ html.personal-site[data-personal-theme="kurumi"] {
   color: var(--theme-text);
 }
 .personal-site .topbar { border-color: var(--theme-border); }
-.personal-site .logo span { color: var(--theme-accent); }
 .personal-site .intro { color: var(--theme-text); }
 .personal-site .lab-link,
 .personal-site .enter { border-color: var(--theme-border-strong); }
@@ -140,13 +139,11 @@ html.personal-site[data-personal-theme="kurumi"] {
 /* Opt in after initial theme selection, avoiding a default-theme flash on load. */
 @media (prefers-reduced-motion: no-preference) {
   .personal-site[data-personal-theme-ready] :where(
-    body, .home, .about-page, .topbar, .logo span, .intro, .enter, .enter b,
+    body, .home, .about-page, .topbar, .intro, .enter, .enter b,
     .lab-link, .info, .info-row, .info-row span, .info small, .clock strong,
     footer, .personal-theme-switch, .personal-theme-switch button,
-    .section-index, .nickname, .profile-meta,
-    .profile-image img, .about-section, .section-heading span,
-    .interest-list article, .interest-list p, .anime-art, .anime-item p,
-    .about-links, .about-links a, .about-links button, .about-links span, .sr-status,
+    .profile-meta, .profile-intro,
+    .about-links a, .about-links button, .anime-item figcaption, .anime-item [lang="en"],
     .yt-player-shell, .yt-player-heading small, .yt-now-playing span,
     .yt-now-playing small, .yt-controls button, .yt-volume, .yt-status,
     .yt-playlist-heading, .yt-playlist-heading span, .yt-playlist-heading small,

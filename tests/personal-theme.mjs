@@ -54,6 +54,24 @@ for (const stored of [null, '', 'broken', 'BOCCHI', 'light']) {
 
 {
   const page = fixture({ stored: 'kurumi' });
+  const { document, Event } = page.window;
+  const photo = document.createElement('button');
+  photo.hidden = true;
+  photo.dataset.personalThemeChoice = 'bocchi';
+  document.body.append(photo);
+  document.dispatchEvent(new Event('DOMContentLoaded'));
+  assert.equal(photo.hidden, false, 'photo controls following the navigation are enabled');
+  assert.equal(photo.getAttribute('aria-pressed'), 'false');
+  photo.click();
+  page.check('bocchi');
+  assert.equal(photo.getAttribute('aria-pressed'), 'true');
+  page.button('kurumi').click();
+  assert.equal(photo.getAttribute('aria-pressed'), 'false');
+  page.close();
+}
+
+{
+  const page = fixture({ stored: 'kurumi' });
   page.check('kurumi');
   // Nested icon/text clicks bubble to the existing button handler.
   page.button('bocchi').querySelector('span').click();
