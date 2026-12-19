@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-18T21:57:01.024Z",
+  "updatedAt": "2026-12-19T01:15:54.864Z",
   "items": [
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T22:41:27.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    },
     {
       "title": "FreshBooks takes accounting platform offline after security threat",
       "source": "BleepingComputer",
@@ -114,12 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-18T05:21:43.000Z",
       "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-    },
-    {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "source": "The Hacker News",
-      "date": "2026-12-18T05:21:26.000Z",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
     }
   ]
 }
