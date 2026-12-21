@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-20T23:31:03.823Z",
+  "updatedAt": "2026-12-21T05:34:39.731Z",
   "items": [
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "source": "BleepingComputer",
+      "date": "2026-12-21T03:53:54.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    },
     {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "source": "BleepingComputer",
@@ -114,12 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-18T11:13:35.000Z",
       "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "source": "BleepingComputer",
-      "date": "2026-12-18T10:20:40.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
     }
   ]
 }
