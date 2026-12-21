@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-21T05:34:39.731Z",
+  "updatedAt": "2026-12-21T15:10:19.279Z",
   "items": [
+    {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "source": "BleepingComputer",
+      "date": "2026-12-21T15:01:11.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+    },
+    {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "source": "BleepingComputer",
+      "date": "2026-12-21T12:56:24.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+    },
+    {
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "source": "The Hacker News",
+      "date": "2026-12-21T12:29:54.000Z",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "source": "The Hacker News",
+      "date": "2026-12-21T12:21:36.000Z",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "source": "BleepingComputer",
+      "date": "2026-12-21T11:38:02.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+    },
+    {
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "source": "The Hacker News",
+      "date": "2026-12-21T11:30:25.000Z",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    },
+    {
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "source": "The Hacker News",
+      "date": "2026-12-21T11:30:00.000Z",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+    },
+    {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "source": "The Hacker News",
+      "date": "2026-12-21T07:27:23.000Z",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+    },
     {
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "source": "BleepingComputer",
@@ -72,54 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-18T17:45:31.000Z",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "source": "The Hacker News",
-      "date": "2026-12-18T17:44:35.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-    },
-    {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "source": "BleepingComputer",
-      "date": "2026-12-18T15:00:10.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "source": "The Hacker News",
-      "date": "2026-12-18T12:02:23.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA",
-      "date": "2026-12-18T12:00:00.000Z",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "source": "The Hacker News",
-      "date": "2026-12-18T11:37:38.000Z",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
-    },
-    {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "source": "The Hacker News",
-      "date": "2026-12-18T11:25:19.000Z",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-18T11:24:48.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
-    },
-    {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "source": "The Hacker News",
-      "date": "2026-12-18T11:13:35.000Z",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
     }
   ]
 }
