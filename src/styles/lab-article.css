@@ -89,11 +89,17 @@ html[data-theme="dark"] .lab-entry .article-layout { color: #fff; }
   border-top: 1px solid var(--border);
 }
 
-.lab-entry .prose h1 { scroll-margin-top: 25px; }
-.lab-entry .prose h2 {
-  font-size: clamp(1.5rem, 2.2vw, 1.95rem);
-  letter-spacing: -.035em;
+.lab-entry .prose :is(h1, h2, h3) {
+  margin: 1em 0 .5em;
+  scroll-margin-top: 25px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -.01em;
 }
+
+.lab-entry .prose h1 { font-size: 1.875rem; }
+.lab-entry .prose h2 { font-size: 1.5rem; }
+.lab-entry .prose h3 { font-size: 1.25rem; }
 
 .lab-entry .toc {
   max-height: calc(100vh - 5rem);
