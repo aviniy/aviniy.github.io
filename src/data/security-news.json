@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-22T19:16:57.690Z",
+  "updatedAt": "2026-12-22T23:52:22.834Z",
   "items": [
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "source": "BleepingComputer",
+      "date": "2026-12-22T22:32:06.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "source": "BleepingComputer",
+      "date": "2026-12-22T21:25:12.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+    },
     {
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "source": "BleepingComputer",
@@ -56,6 +68,12 @@
       "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
     },
     {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "date": "2026-12-22T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
       "source": "BleepingComputer",
       "date": "2026-12-22T11:11:31.000Z",
@@ -102,24 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-22T02:26:28.000Z",
       "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
-    },
-    {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T23:00:16.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
-    },
-    {
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T21:02:55.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
-    },
-    {
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T19:02:59.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
     }
   ]
 }
