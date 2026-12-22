@@ -1,0 +1,33 @@
+---
+import { load } from 'cheerio';
+
+const { typography, preview = false } = Astro.props;
+const html = (await Astro.slots.render('default')) ?? '';
+const $ = load(html, null, false);
+
+// Imported HTML can contain headings without the IDs Astro gives Markdown headings.
+let nextId = 0;
+const toc = $('h1,h2,h3').map((_, el) => {
+  const heading = $(el);
+  let id = heading.attr('id');
+  if (!id) {
+    do { id = `section-${++nextId}`; } while ($(`#${id}`).length);
+    heading.attr('id', id);
+  }
+  return { id, depth: el.tagName.slice(1), text: heading.text().trim() };
+}).get();
+const showToc = preview || toc.length > 0;
+---
+<div class="article-layout">
+  <div class="entry-body">
+    {showToc && <details class="mobile-toc" hidden={preview}>
+      <summary>목차</summary>
+      <nav aria-label="목차">{toc.map(h => <a data-depth={h.depth} href={`#${h.id}`}>{h.text}</a>)}</nav>
+    </details>}
+    <div class="prose" style={typography && { "font-family": typography.fontFamily, "font-size": typography.fontSize }} set:html={nextId ? $.html() : html} />
+  </div>
+  {showToc && <aside class="toc" hidden={preview}>
+    <div class="toc-title">ON THIS PAGE</div>
+    <nav aria-label="목차">{toc.map(h => <a data-depth={h.depth} href={`#${h.id}`}>{h.text}</a>)}</nav>
+  </aside>}
+</div>

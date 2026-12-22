@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleBody from '../../components/ArticleBody.astro';
 import ArticleCover from '../../components/ArticleCover.astro';
 import CodeHighlighter from '../../components/CodeHighlighter.astro';
 import { allPosts } from '../../lib/posts.js';
@@ -13,19 +14,13 @@ const placeholderDate = new Date('2000-01-01');
   <article class="lab-entry" hidden>
     <nav class="breadcrumbs" aria-label="현재 위치">Home / <span id="preview-category"></span></nav>
     <ArticleCover title="게시글 미리보기" description=" " tags={[' ']} createdAt={placeholderDate} updatedAt={new Date('2000-01-02')} />
-    <div class="article-layout">
-      <div class="entry-body">
-        <details class="mobile-toc" hidden><summary>목차</summary><nav aria-label="목차"></nav></details>
-        <div class="prose"></div>
-      </div>
-      <aside class="toc" hidden><div class="toc-title">ON THIS PAGE</div><nav aria-label="목차"></nav></aside>
-    </div>
+    <ArticleBody preview />
   </article>
   <CodeHighlighter />
 </BaseLayout>
 <style>
-  [hidden] { display: none !important; }
-  .article-layout:has(> .toc[hidden]) { display: block; }
+  [hidden], .lab-entry :global([hidden]) { display: none !important; }
+  .lab-entry :global(.article-layout:has(> .toc[hidden])) { display: block; }
 </style>
 <script>
   import DOMPurify from 'dompurify';
@@ -101,7 +96,7 @@ const placeholderDate = new Date('2000-01-01');
     }
     Object.assign(prose.style, articleTypography(draft.bodyFont, draft.bodySize));
     prose.replaceChildren(body);
-    const headings = Array.from(prose.querySelectorAll('h2,h3'));
+    const headings = Array.from(prose.querySelectorAll('h1,h2,h3'));
     headings.forEach((heading, index) => heading.id = 'preview-heading-' + index);
     for (const toc of article.querySelectorAll<HTMLElement>('.toc,.mobile-toc')) {
       toc.hidden = !headings.length;
@@ -110,7 +105,7 @@ const placeholderDate = new Date('2000-01-01');
         const link = document.createElement('a');
         link.href = '#' + heading.id;
         link.textContent = heading.textContent;
-        link.classList.toggle('indent', heading.tagName === 'H3');
+        link.dataset.depth = heading.tagName.slice(1);
         return link;
       }));
     }

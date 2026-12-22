@@ -6,7 +6,7 @@ import { load } from 'cheerio';
 import JSZip from 'jszip';
 
 const zip = new JSZip();
-zip.file('노트.html','<html><head><title>한글 노트</title></head><body><main><h2>개요</h2><p>내용 <a href="다음.html">다음</a></p><img src="노트/사진.png" alt="사진"><pre><code>echo hello</code></pre><table><tr><td>값</td></tr></table><details><summary>펼치기</summary><p>내용</p></details><script>alert(1)</script><a href="javascript:alert(1)">위험</a></main></body></html>');
+zip.file('노트.html','<html><head><title>한글 노트</title></head><body><main><h1>시작</h1><h2>개요</h2><p>내용 <a href="다음.html">다음</a></p><img src="노트/사진.png" alt="사진"><pre><code>echo hello</code></pre><table><tr><td>값</td></tr></table><details><summary>펼치기</summary><p>내용</p></details><script>alert(1)</script><a href="javascript:alert(1)">위험</a></main></body></html>');
 zip.file('다음.html','<html><head><title>다음 글</title></head><body><main><h2>두 번째</h2></main></body></html>');
 zip.file('bandit/Level 0.html','<html><head><title>Level 0</title></head><body><main><h2>접속</h2><a href="../다음.html">다음</a><img src="../노트/사진.png"></main></body></html>');
 zip.file('Dreamhack/Web/Web Challenge.html','<html><head><title>Web Challenge</title></head><body><main><h2>분석</h2></main></body></html>');
@@ -71,6 +71,14 @@ updatedAt: "2026-01-01"
 ---
 
 포인터에는 메모리 주소가 저장됩니다.
+
+---
+
+# 주소
+## 변수
+### 예시
+#### 참고
+# 주소
 `,{encoding:'utf8',flag:'wx'});
 
   const problems = [
@@ -91,8 +99,22 @@ updatedAt: "2026-01-01"
   const categoryUrl = '/lab/computer-science/computer-architecture/';
   const articleUrl = `${categoryUrl}${encodeURIComponent(koreanSlug)}/`;
   const article = load(await fs.readFile(path.join(root,'dist',categoryUrl,koreanSlug,'index.html'),'utf8'));
-  assert.equal(article('article h1').text().trim(),koreanTitle);
+  assert.equal(article('#post-title').text().trim(),koreanTitle);
   assert.equal(article('article .prose p').first().text().trim(),'포인터에는 메모리 주소가 저장됩니다.');
+  assert.equal(article('.prose hr').length,1);
+  const checkToc = ($, titles) => {
+    const headings = $('.prose').find('h1,h2,h3').toArray();
+    const ids = headings.map(h => $(h).attr('id'));
+    assert.ok(ids.every(Boolean));
+    assert.equal(new Set(ids).size,titles.length);
+    for (const nav of ['.toc', '.mobile-toc']) {
+      const links = $(nav + ' a').toArray();
+      assert.deepEqual(links.map(a => $(a).text()),titles);
+      assert.deepEqual(links.map(a => $(a).attr('href')),ids.map(id => '#' + id));
+      assert.deepEqual(links.map(a => $(a).attr('data-depth')),headings.map(h => h.tagName.slice(1)));
+    }
+  };
+  checkToc(article,['주소','변수','예시','주소']);
   assert.equal(new URL(article('link[rel="canonical"]').attr('href')).pathname,articleUrl);
   const breadcrumbs = article('article .breadcrumbs a').toArray().map(link => [
     article(link).text().trim(), article(link).attr('href')
@@ -112,6 +134,7 @@ updatedAt: "2026-01-01"
   checkLinks(output);
   checkLinks(await fs.readFile(path.join(root,'dist/lab/wargame-ctf/overthewire/bandit/level-0/index.html'),'utf8'));
   assert.match(output,/id="개요-0"/);
+  checkToc(load(output),['시작','개요']);
   const target = '/lab/wargame-ctf/overthewire/bandit/level-0/';
   const id = created.find(file => file.startsWith('level-0-')).slice(0,-3);
   for (const prefix of ['posts', 'lab/posts']) {
