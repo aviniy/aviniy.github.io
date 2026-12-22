@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-22T11:32:01.331Z",
+  "updatedAt": "2026-12-22T19:16:57.690Z",
   "items": [
+    {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "source": "BleepingComputer",
+      "date": "2026-12-22T18:50:58.000Z",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "source": "The Hacker News",
+      "date": "2026-12-22T17:42:41.000Z",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "source": "The Hacker News",
+      "date": "2026-12-22T17:31:20.000Z",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "source": "BleepingComputer",
+      "date": "2026-12-22T16:32:08.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+    },
+    {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "source": "BleepingComputer",
+      "date": "2026-12-22T15:36:47.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "source": "The Hacker News",
+      "date": "2026-12-22T14:53:38.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    },
+    {
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "source": "BleepingComputer",
+      "date": "2026-12-22T12:17:34.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
+    },
+    {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "source": "The Hacker News",
+      "date": "2026-12-22T12:01:04.000Z",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "source": "The Hacker News",
+      "date": "2026-12-22T12:00:00.000Z",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+    },
     {
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
       "source": "BleepingComputer",
@@ -14,7 +68,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
     },
     {
-      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "source": "BleepingComputer",
       "date": "2026-12-22T09:01:11.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
@@ -66,60 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-21T19:02:59.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
-    },
-    {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "source": "The Hacker News",
-      "date": "2026-12-21T18:53:31.000Z",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-    },
-    {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "source": "The Hacker News",
-      "date": "2026-12-21T18:33:29.000Z",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
-    },
-    {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "source": "The Hacker News",
-      "date": "2026-12-21T18:09:44.000Z",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "source": "The Hacker News",
-      "date": "2026-12-21T17:56:57.000Z",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
-    },
-    {
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T16:01:21.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
-    },
-    {
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T15:26:55.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
-    },
-    {
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "source": "The Hacker News",
-      "date": "2026-12-21T15:10:41.000Z",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
-    },
-    {
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T15:01:11.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
-    },
-    {
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T12:56:24.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
     }
   ]
 }
