@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-24T00:19:20.814Z",
+  "updatedAt": "2026-12-24T07:25:04.399Z",
   "items": [
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "source": "The Hacker News",
+      "date": "2026-12-24T06:32:03.000Z",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "source": "The Hacker News",
+      "date": "2026-12-24T05:48:28.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "source": "BleepingComputer",
@@ -108,18 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-23T10:40:05.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "source": "The Hacker News",
-      "date": "2026-12-23T10:00:46.000Z",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-23T09:34:17.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
     }
   ]
 }
