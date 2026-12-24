@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-24T15:41:46.922Z",
+  "updatedAt": "2026-12-24T21:17:14.388Z",
   "items": [
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "source": "BleepingComputer",
+      "date": "2026-12-24T20:35:45.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "source": "The Hacker News",
+      "date": "2026-12-24T16:02:30.000Z",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
     {
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
       "source": "The Hacker News",
@@ -108,18 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-23T15:43:25.000Z",
       "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "source": "The Hacker News",
-      "date": "2026-12-23T15:29:06.000Z",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-23T15:00:10.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
     }
   ]
 }
