@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-25T16:33:23.181Z",
+  "updatedAt": "2026-12-25T21:57:00.000Z",
   "items": [
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "source": "The Hacker News",
+      "date": "2026-12-25T18:28:52.000Z",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "source": "The Hacker News",
+      "date": "2026-12-25T17:19:21.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "source": "The Hacker News",
+      "date": "2026-12-25T15:53:47.000Z",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    },
     {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "source": "BleepingComputer",
@@ -102,24 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-24T06:32:03.000Z",
       "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "source": "The Hacker News",
-      "date": "2026-12-24T05:48:28.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "source": "BleepingComputer",
-      "date": "2026-12-23T20:56:29.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
-    },
-    {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "source": "BleepingComputer",
-      "date": "2026-12-23T20:19:22.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
     }
   ]
 }
