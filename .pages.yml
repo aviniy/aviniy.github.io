@@ -87,9 +87,13 @@ content:
         options:
           format: yyyy-MM-dd
       - name: draft
-        label: 임시 저장
+        label: 공개 여부
+        description: ‘게시’를 누르면 사이트에 반영됩니다. 비공개 글도 공개 GitHub 저장소에는 원문이 남습니다.
         type: boolean
         default: false
+        options:
+          falseLabel: 공개
+          trueLabel: 비공개
       - name: notionSource
         label: Notion 원본 ID
         type: string
