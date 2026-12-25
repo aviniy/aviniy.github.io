@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-25T08:58:40.216Z",
+  "updatedAt": "2026-12-25T16:33:23.181Z",
   "items": [
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "source": "BleepingComputer",
+      "date": "2026-12-25T15:21:32.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "source": "The Hacker News",
+      "date": "2026-12-25T10:01:01.000Z",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "source": "The Hacker News",
+      "date": "2026-12-25T09:15:38.000Z",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    },
     {
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
       "source": "The Hacker News",
@@ -102,24 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-23T20:19:22.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "source": "The Hacker News",
-      "date": "2026-12-23T19:36:16.000Z",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "source": "BleepingComputer",
-      "date": "2026-12-23T18:33:14.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "source": "BleepingComputer",
-      "date": "2026-12-23T17:40:49.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
     }
   ]
 }
