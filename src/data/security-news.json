@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-25T01:24:26.036Z",
+  "updatedAt": "2026-12-25T08:58:40.216Z",
   "items": [
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "source": "The Hacker News",
+      "date": "2026-12-25T06:53:34.000Z",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "source": "The Hacker News",
+      "date": "2026-12-25T06:09:38.000Z",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "source": "The Hacker News",
+      "date": "2026-12-25T05:46:28.000Z",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "source": "BleepingComputer",
@@ -102,24 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-23T17:40:49.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "source": "The Hacker News",
-      "date": "2026-12-23T16:50:51.000Z",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "source": "The Hacker News",
-      "date": "2026-12-23T16:09:00.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "source": "The Hacker News",
-      "date": "2026-12-23T15:43:25.000Z",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
     }
   ]
 }
