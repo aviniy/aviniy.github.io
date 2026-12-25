@@ -17,7 +17,7 @@ tags:
   - Capabilities
 createdAt: 2026-12-22
 updatedAt: 2026-12-22
-draft: false
+draft: true
 bodyFont: sans
 bodySize: 16px
 ---

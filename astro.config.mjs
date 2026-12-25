@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import { satteri } from '@astrojs/markdown-satteri';
 import { mathMarkdown } from './src/lib/math-markdown.js';
 import { postRedirects } from './src/config/post-redirects.js';
+import { excludeDraftImages } from './scripts/draft-images.mjs';
 
 let outputDirectory;
 
@@ -11,6 +12,10 @@ export default defineConfig({
   site: 'https://aviniy.github.io',
   base: '/',
   integrations: [
+    {
+      name: 'lab-draft-images',
+      hooks: { 'astro:build:done': excludeDraftImages },
+    },
     {
       name: 'lab-sitemap',
       hooks: {
