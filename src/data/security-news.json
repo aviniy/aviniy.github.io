@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-26T02:19:37.686Z",
+  "updatedAt": "2026-12-26T09:53:15.287Z",
   "items": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "source": "The Hacker News",
+      "date": "2026-12-26T08:47:44.000Z",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "source": "The Hacker News",
+      "date": "2026-12-26T06:46:11.000Z",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "source": "The Hacker News",
@@ -108,18 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-24T09:49:51.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "source": "The Hacker News",
-      "date": "2026-12-24T09:24:19.000Z",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "source": "The Hacker News",
-      "date": "2026-12-24T09:24:16.000Z",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
     }
   ]
 }
