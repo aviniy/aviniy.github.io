@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-26T16:20:55.435Z",
+  "updatedAt": "2026-12-26T20:51:10.213Z",
   "items": [
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "source": "BleepingComputer",
+      "date": "2026-12-26T16:49:38.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
     {
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
       "source": "BleepingComputer",
@@ -114,12 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-24T14:00:43.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-24T13:02:50.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
     }
   ]
 }
