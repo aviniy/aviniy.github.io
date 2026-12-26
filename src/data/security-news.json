@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-25T21:57:00.000Z",
+  "updatedAt": "2026-12-26T02:19:37.686Z",
   "items": [
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "source": "The Hacker News",
+      "date": "2026-12-25T22:10:54.000Z",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    },
     {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "source": "The Hacker News",
@@ -114,12 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-24T09:24:16.000Z",
       "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "source": "The Hacker News",
-      "date": "2026-12-24T06:32:03.000Z",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
     }
   ]
 }
