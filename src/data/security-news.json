@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-27T14:31:27.022Z",
+  "updatedAt": "2026-12-27T19:43:22.554Z",
   "items": [
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "source": "BleepingComputer",
+      "date": "2026-12-27T16:40:59.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "source": "BleepingComputer",
+      "date": "2026-12-27T15:37:46.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    },
     {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "source": "BleepingComputer",
@@ -108,18 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-24T14:09:37.000Z",
       "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "source": "The Hacker News",
-      "date": "2026-12-24T14:06:20.000Z",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
-    },
-    {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "source": "BleepingComputer",
-      "date": "2026-12-24T14:00:43.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
     }
   ]
 }
