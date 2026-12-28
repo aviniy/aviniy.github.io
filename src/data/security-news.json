@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-27T23:49:24.222Z",
+  "updatedAt": "2026-12-28T06:22:03.082Z",
   "items": [
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "source": "The Hacker News",
+      "date": "2026-12-28T05:46:55.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "source": "The Hacker News",
+      "date": "2026-12-28T04:34:56.000Z",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "source": "The Hacker News",
+      "date": "2026-12-28T04:16:20.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "source": "The Hacker News",
+      "date": "2026-12-28T03:49:24.000Z",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "source": "The Hacker News",
+      "date": "2026-12-28T03:04:29.000Z",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    },
     {
       "title": "Vodafone data breach exposes banking details of some UK customers",
       "source": "BleepingComputer",
@@ -90,36 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-25T06:53:34.000Z",
       "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
-    },
-    {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "source": "The Hacker News",
-      "date": "2026-12-25T06:09:38.000Z",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "source": "The Hacker News",
-      "date": "2026-12-25T05:46:28.000Z",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-    },
-    {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "source": "BleepingComputer",
-      "date": "2026-12-24T20:35:45.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "source": "The Hacker News",
-      "date": "2026-12-24T16:02:30.000Z",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "source": "The Hacker News",
-      "date": "2026-12-24T14:09:37.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
     }
   ]
 }
