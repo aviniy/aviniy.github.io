@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-28T06:22:03.082Z",
+  "updatedAt": "2026-12-28T17:45:06.900Z",
   "items": [
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "source": "The Hacker News",
+      "date": "2026-12-28T16:27:40.000Z",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "source": "The Hacker News",
+      "date": "2026-12-28T16:09:24.000Z",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "source": "The Hacker News",
+      "date": "2026-12-28T16:04:50.000Z",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "source": "The Hacker News",
+      "date": "2026-12-28T15:47:05.000Z",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "source": "BleepingComputer",
+      "date": "2026-12-28T15:45:22.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "source": "BleepingComputer",
+      "date": "2026-12-28T15:23:54.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "source": "BleepingComputer",
+      "date": "2026-12-28T14:39:18.000Z",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "source": "BleepingComputer",
+      "date": "2026-12-28T13:28:56.000Z",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "source": "BleepingComputer",
+      "date": "2026-12-28T12:23:41.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
     {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
       "source": "The Hacker News",
@@ -66,60 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-26T08:47:44.000Z",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "source": "The Hacker News",
-      "date": "2026-12-26T06:46:11.000Z",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "source": "The Hacker News",
-      "date": "2026-12-25T22:10:54.000Z",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "source": "The Hacker News",
-      "date": "2026-12-25T18:28:52.000Z",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "source": "The Hacker News",
-      "date": "2026-12-25T17:19:21.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "source": "The Hacker News",
-      "date": "2026-12-25T15:53:47.000Z",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
-    },
-    {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "source": "BleepingComputer",
-      "date": "2026-12-25T15:21:32.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "source": "The Hacker News",
-      "date": "2026-12-25T10:01:01.000Z",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "source": "The Hacker News",
-      "date": "2026-12-25T09:15:38.000Z",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "source": "The Hacker News",
-      "date": "2026-12-25T06:53:34.000Z",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
     }
   ]
 }
