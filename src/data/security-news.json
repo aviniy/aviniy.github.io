@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T17:57:48.333Z",
+  "updatedAt": "2026-12-29T23:33:50.797Z",
   "items": [
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-29T20:36:45.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "source": "BleepingComputer",
+      "date": "2026-12-29T19:17:32.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    },
     {
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
       "source": "BleepingComputer",
@@ -68,6 +80,12 @@
       "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
     },
     {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "date": "2026-12-29T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
       "title": "Microsoft Defender fails to block malicious sites on iPhones",
       "source": "BleepingComputer",
       "date": "2026-12-29T10:56:50.000Z",
@@ -102,24 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-29T04:07:44.000Z",
       "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "source": "The Hacker News",
-      "date": "2026-12-29T03:48:40.000Z",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
-    },
-    {
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-      "source": "The Hacker News",
-      "date": "2026-12-29T03:36:54.000Z",
-      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
-    },
-    {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "source": "The Hacker News",
-      "date": "2026-12-29T03:18:00.000Z",
-      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
     }
   ]
 }
