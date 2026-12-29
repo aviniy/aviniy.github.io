@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-28T17:45:06.900Z",
+  "updatedAt": "2026-12-29T01:51:36.976Z",
   "items": [
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "source": "BleepingComputer",
+      "date": "2026-12-28T22:51:08.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "source": "BleepingComputer",
+      "date": "2026-12-28T21:37:41.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-28T19:59:35.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "source": "The Hacker News",
+      "date": "2026-12-28T17:00:39.000Z",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+    },
     {
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "source": "The Hacker News",
@@ -56,6 +80,12 @@
       "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
     },
     {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "date": "2026-12-28T12:00:00.000Z",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
       "source": "The Hacker News",
       "date": "2026-12-28T05:46:55.000Z",
@@ -90,36 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-27T16:40:59.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
-    },
-    {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "source": "BleepingComputer",
-      "date": "2026-12-27T15:37:46.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "source": "BleepingComputer",
-      "date": "2026-12-26T16:49:38.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "source": "BleepingComputer",
-      "date": "2026-12-26T15:32:34.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-    },
-    {
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "source": "BleepingComputer",
-      "date": "2026-12-26T14:31:40.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "source": "The Hacker News",
-      "date": "2026-12-26T08:47:44.000Z",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
     }
   ]
 }
