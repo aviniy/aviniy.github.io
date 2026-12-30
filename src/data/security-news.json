@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T23:33:50.797Z",
+  "updatedAt": "2026-12-30T06:17:29.226Z",
   "items": [
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "source": "The Hacker News",
+      "date": "2026-12-30T05:18:45.000Z",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "source": "The Hacker News",
+      "date": "2026-12-30T02:38:42.000Z",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
     {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "source": "BleepingComputer",
@@ -108,18 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-29T07:50:25.000Z",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "source": "The Hacker News",
-      "date": "2026-12-29T04:18:04.000Z",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-    },
-    {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "source": "The Hacker News",
-      "date": "2026-12-29T04:07:44.000Z",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
     }
   ]
 }
