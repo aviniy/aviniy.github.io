@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-31T02:39:26.351Z",
+  "updatedAt": "2026-12-31T10:48:16.177Z",
   "items": [
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "source": "The Hacker News",
+      "date": "2026-12-31T08:51:31.000Z",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "source": "The Hacker News",
+      "date": "2026-12-31T08:48:35.000Z",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "source": "The Hacker News",
+      "date": "2026-12-31T08:34:19.000Z",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+    },
+    {
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "source": "BleepingComputer",
+      "date": "2026-12-31T08:15:23.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+    },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "source": "The Hacker News",
@@ -96,30 +120,6 @@
       "source": "The Hacker News",
       "date": "2026-12-30T07:57:59.000Z",
       "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "source": "The Hacker News",
-      "date": "2026-12-30T05:18:45.000Z",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "source": "The Hacker News",
-      "date": "2026-12-30T02:38:42.000Z",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-    },
-    {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-29T20:36:45.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "source": "BleepingComputer",
-      "date": "2026-12-29T19:17:32.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
     }
   ]
 }
