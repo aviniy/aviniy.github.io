@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-31T18:42:22.472Z",
+  "updatedAt": "2027-01-01T00:30:33.035Z",
   "items": [
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-31T20:56:54.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "source": "BleepingComputer",
@@ -114,12 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-30T13:58:29.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
-    },
-    {
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "source": "BleepingComputer",
-      "date": "2026-12-30T13:10:18.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
     }
   ]
 }
