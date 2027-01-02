@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2027-01-01T22:43:36.209Z",
+  "updatedAt": "2027-01-02T03:27:19.552Z",
   "items": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "source": "The Hacker News",
+      "date": "2027-01-02T01:52:58.000Z",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "source": "BleepingComputer",
@@ -114,12 +120,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-31T08:15:23.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
-    },
-    {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "source": "The Hacker News",
-      "date": "2026-12-31T02:17:50.000Z",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
     }
   ]
 }
